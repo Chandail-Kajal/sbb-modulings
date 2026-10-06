@@ -22,21 +22,19 @@ export const Footer = () => {
         {/* Adjusted vertical padding and wide letterbox spacing */}
         <div className="section-container py-14 sm:py-16 lg:py-20 xl:py-24">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-6 xl:gap-8 2xl:gap-12 items-start">
-            
+
             {/* Left Column: Logo + Company Info */}
             <div className="lg:col-span-4 xl:col-span-4 flex flex-col gap-5 lg:gap-6">
               <div className="flex items-center">
                 <Image
-                  src="/shree_logo_white.png"
-                  alt="SBB Logo"
-                  width={150}
-                  height={150}
-                  className="object-contain h-20 w-20 sm:h-24 sm:w-24"
+                  src="/shreelogowhite.png"
+                  alt="SBB Mouldings logo"
+                  width={450}
+                  height={180}
+                  className="h-16 w-auto object-contain object-left sm:h-20 lg:h-24"
                 />
               </div>
-              <h3 className="text-fluid-24 font-bold">
-                SBB Mouldings Pvt. Ltd.
-              </h3>
+              
               <p className="text-fluid-16 font-ce text-primary-foreground leading-relaxed max-w-sm">
                 Advanced injection moulding and assembly solutions for the automotive, HVAC, white goods, and industrial sectors. With high-capacity manufacturing infrastructure and experienced professionals, we deliver precision components and reliable production solutions.
               </p>
@@ -44,7 +42,7 @@ export const Footer = () => {
 
             {/* Right Columns: Adjusted 12-column grid distribution for accurate spacing */}
             <div className="grid lg:col-span-8 xl:col-span-8 lg:grid-cols-12 md:grid-cols-2 sm:grid-cols-1 gap-8 lg:gap-6 xl:gap-8 pt-1">
-              
+
               {/* Quick Links (lg:col-span-3) */}
               <div className="lg:col-span-3 flex flex-col gap-5 lg:gap-6">
                 <h4 className="text-fluid-24 font-semibold text-primary-foreground">
