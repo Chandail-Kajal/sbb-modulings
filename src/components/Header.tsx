@@ -49,9 +49,9 @@ export const Header = () => {
             <Link href="/">
               <Image
                 className="h-15 w-auto"
-                src="/shree_logo.png"
-                height={100}
-                width={100}
+                src="/shree_logo.svg"
+                height={150}
+                width={150}
                 alt="logo"
                 priority
               />
