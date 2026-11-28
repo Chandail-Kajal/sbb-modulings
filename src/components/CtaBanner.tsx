@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { site } from "@/lib/site";
 
 export const CtaBanner = () => {
   return (
@@ -26,14 +28,17 @@ export const CtaBanner = () => {
             <h2 className="text-fluid-32 font-bold leading-tight">
               {"Let's Build the Next Generation of Components Together."}
             </h2>
+            <p className="text-fluid-16 font-semibold uppercase tracking-[0.22em] text-white">
+              {site.name} — {site.tagline}
+            </p>
             <p className="text-fluid-16 text-white/80 leading-snug max-w-lg">
-              Short supporting text focused on OEM and manufacturing
-              partnerships.
+              From tooling input to boxed, traceable finished goods, SBB Mouldings
+              supports your moulding and assembly program end to end.
             </p>
             <div className="pt-2 w-full sm:w-auto">
-              <button className="w-full sm:w-auto bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-lg transition-colors cursor-pointer shadow-md">
-                Request A Quote
-              </button>
+              <Link href="/contact-us?enquiry=quote" className="w-full sm:w-auto bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-lg transition-colors cursor-pointer shadow-md inline-block text-center">
+Request a Quote
+</Link>
             </div>
           </div>
 

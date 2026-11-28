@@ -1,34 +1,12 @@
 "use client";
+import { faqs } from "./work-faq.data";
+import Link from "next/link";
 
 import { useState } from "react";
 import { Section } from "../Section";
 
-interface FaqItem {
-  id: string;
-  question: string;
-  answer: string;
-}
 
-const faqs: FaqItem[] = [
-  {
-    id: "components",
-    question: "What kind of components does SBB Mouldings produce?",
-    answer:
-      "Injection-moulded automotive parts, cassette AC final assembled units, split AC indoor unit components, and decorative panel assemblies.",
-  },
-  {
-    id: "cassette-ac",
-    question: "Does SBB assemble finished cassette AC units?",
-    answer:
-      "Yes — full assembled units for Panasonic, LLOYD (Havells), Mitsubishi, Blue Star, Daikin and the Amber-line brands.",
-  },
-  {
-    id: "samples",
-    question: "Can I see samples or a product catalogue?",
-    answer:
-      "Yes — request a product catalogue or discuss your specific component using the buttons on this page.",
-  },
-];
+
 
 export default function WorkFaq() {
   const [openId, setOpenId] = useState<string | null>(faqs[0]!.id);
@@ -133,12 +111,12 @@ export default function WorkFaq() {
 
         {/* CTAs */}
         <div className="p-6 flex sm:flex-row flex-col gap-4">
-          <button className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-            Request a Product Catalogue
-          </button>
-          <button className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-            Discuss Your Component
-          </button>
+          <Link href="/contact-us?enquiry=catalogue" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Request a Product Catalogue
+</Link>
+          <Link href="/contact-us?enquiry=component" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Discuss Your Component
+</Link>
         </div>
       </div>
     </Section>

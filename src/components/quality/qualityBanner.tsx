@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Section } from "../Section";
 
 export const QualityBanner = () => {
@@ -24,16 +25,16 @@ export const QualityBanner = () => {
             </h2>
 
             <p className="text-fluid-16 text-white/80 leading-relaxed max-w-lg font-ce">
-              Download our certification and quality documentation, or schedule
+              Request our certification and quality documentation, or schedule
               a facility audit to see our systems in action.
             </p>
             <div className="pt-2 flex flex-col sm:flex-row gap-3 sm:gap-4 w-full">
-              <button className="w-full sm:w-auto text-center bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-                Request Our Quality Documentation
-              </button>
-              <button className="w-full sm:w-auto text-center bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-                Schedule a Facility Audit
-              </button>
+              <Link href="/contact-us?enquiry=quality-documents" className="w-full sm:w-auto text-center bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Request Our Quality Documentation
+</Link>
+              <Link href="/contact-us?enquiry=facility-audit" className="w-full sm:w-auto text-center bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Schedule a Facility Audit
+</Link>
             </div>
           </div>
 

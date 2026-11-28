@@ -7,7 +7,7 @@ export function BuiltOnExperience() {
             <div className="pointer-events-none absolute inset-0 z-0">
                 <Image
                     src="/map-bg.jpg"
-                    alt="Abstract background pattern"
+                    alt=""
                     fill
                     className="object-cover h-full opacity-15"
                     priority
@@ -36,7 +36,7 @@ export function BuiltOnExperience() {
                     </p>
 
                     <p>
-                        The company&lsquo;s first unit went into operation in Bawal, Rewari shortly after, and has since grown into a three-facility operation — adding a second unit in 2021 and a third, 4,000 sqm facility in December 2024 dedicated to new moulding capacity, assembly and finished-goods warehousing.
+                        The company&lsquo;s first unit went into operation in Bawal, Rewari shortly after, and has since grown into a four-unit operation — adding a second unit in 2021, a third, 4,000 sqm facility in December 2024 dedicated to new moulding capacity, assembly and finished-goods warehousing, and a fourth unit since.
                     </p>
                 </div>
             </div>

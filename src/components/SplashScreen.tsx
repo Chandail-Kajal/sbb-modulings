@@ -204,7 +204,7 @@ export default function SplashScreen({
         }
         .sp-glow     { animation: sp-glow 2s ease-out 0.3s both; }
         .sp-brand    { animation: sp-track 1.4s cubic-bezier(0.22, 1, 0.36, 1) 1.6s both; }
-        .sp-tagline  { animation: sp-fade 0.9s ease-out 2s both; }
+        .sp-tagline  { animation: sp-fade 0.6s ease-out 0.4s both; }
         .sp-line     { animation: sp-line 1s cubic-bezier(0.65, 0, 0.35, 1) 1.7s both; }
         .sp-skip     { animation: sp-fade 0.6s ease-out 1.2s both; }
         .sp-progress { animation: sp-progress linear forwards; }
@@ -288,7 +288,7 @@ export default function SplashScreen({
             </p>
           )}
           {tagline && (
-            <p className="sp-tagline mt-3 text-center text-xs tracking-wide text-white/50 font-[family-name:var(--font-helvetica-ce)]">
+            <p className="sp-tagline mt-4 text-center text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] text-white/80 font-[family-name:var(--font-helvetica-ce)]">
               {tagline}
             </p>
           )}

@@ -10,7 +10,7 @@ export function OurPeople() {
       <div className="pointer-events-none absolute inset-0 z-0">
         <Image
           src="/map-bg.jpg"
-          alt="Abstract background pattern"
+          alt=""
           fill
           className="object-cover h-full opacity-35"
           priority
@@ -24,7 +24,7 @@ export function OurPeople() {
               Our People
             </span>
             <h2 className="mt-2 text-fluid-40 font-extrabold text-[#3B3B3B] tracking-tight leading-none">
-              Experienced People.
+              Experienced People.{" "}
               <br />
               Strong Manufacturing.
             </h2>

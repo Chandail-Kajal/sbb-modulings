@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import IndustriesFaq from "@/components/industries/industries-faq";
+import { ClientsSection } from "@/components/clients/ClientsSection";
 import { IndustriesWeServe } from "@/components/industries/industries-weserve";
 import { Section } from "@/components/Section";
 import Image from "next/image";
@@ -13,12 +15,12 @@ export default function Industries() {
       <Section disablePaddingY className="pt-(--section-y)">
         <div className="flex flex-col items-center text-center font-neue section-container">
           <p className="text-fluid-29 font-light text-neutral-500 tracking-tight mb-2">
-            Industries We Serve
+            Industries &amp; Clients
           </p>
 
-          <h2 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-none max-w-6xl">
+          <h1 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-none max-w-6xl">
             Built for Automotive. Proven in HVAC. Trusted Across Industrial.
-          </h2>
+          </h1>
 
           <div className="mt-6 w-full space-y-4 text-fluid-18 text-neutral-600 font-normal max-w-6xl leading-relaxed font-ce">
             <p>
@@ -29,17 +31,16 @@ export default function Industries() {
           </div>
 
           <div className="mt-8">
-            <button
-              type="button"
-              className="px-6 py-3 rounded-xl bg-[#0052cc] text-white text-fluid-16 font-medium hover:bg-[#0041a3] transition-colors"
-            >
-              Request A Quote
-            </button>
+            <Link href="/contact-us?enquiry=quote" className="px-6 py-3 rounded-xl bg-[#0052cc] text-white text-fluid-16 font-medium hover:bg-[#0041a3] transition-colors inline-block text-center">
+Request a Quote
+</Link>
           </div>
         </div>
       </Section>
 
       <IndustriesWeServe />
+
+      <ClientsSection />
 
       <Section className="pb-(--section-y) pt-4">
         <div className="section-container">
@@ -69,9 +70,9 @@ export default function Industries() {
                 </p>
               </div>
               <div className="flex sm:flex-row flex-col gap-4">
-                <button className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-                  Talk to us
-                </button>
+                <Link href="/contact-us?enquiry=industry" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Talk to us
+</Link>
               </div>
             </div>
 

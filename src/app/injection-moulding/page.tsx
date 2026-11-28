@@ -84,7 +84,7 @@ function TonnageShowcase() {
             <div className="flex flex-col lg:max-w-[48%] w-full gap-10">
                 <div className="flex flex-col gap-5">
                     <h4 className="text-fluid-40 font-neue max-w-md text-text-primary leading-none font-bold">
-                        Tonnage Capabilities
+                        Tonnage Capabilities{" "}
                         <span className="block text-primary">
                             of SBB Mouldings
                         </span>
@@ -276,12 +276,12 @@ export default function Injection() {
                     <div className="grid lg:grid-cols-12 items-start gap-8 lg:gap-12">
                         {/* Heading + description */}
                         <div className="lg:col-span-7 flex flex-col gap-6">
-                            <h4 className="text-fluid-40 font-bold leading-[1.05] text-text-primary">
-                                High-Capacity Injection Moulding for
+                            <h1 className="text-fluid-40 font-bold leading-[1.05] text-text-primary">
+                                High-Capacity Injection Moulding for{" "}
                                 <span className="block text-primary">
                                     Demanding Applications
                                 </span>
-                            </h4>
+                            </h1>
                             <p className="max-w-xl font-ce text-fluid-16 text-text-para leading-relaxed">
                                 A 29-machine fleet from 90 to 2,800 tons, backed by engineering support from tooling through to production — built for automotive, HVAC, white goods and industrial parts that can&rsquo;t afford inconsistency.
                             </p>

@@ -2,6 +2,23 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { SolidLocationBuildingIcon, SolidPhoneIcon, SolidMailIcon } from "./SolidLocationBuildingIcon";
+import { site, listedUnits } from "@/lib/site";
+
+const quickLinks = [
+  { label: "About Us", href: "/about-us" },
+  { label: "Quality & Certification", href: "/quality-certifications" },
+  { label: "Industries & Clients", href: "/industries" },
+  { label: "Our Work", href: "/our-work" },
+  { label: "Careers", href: "/careers" },
+  { label: "Contact Us", href: "/contact-us" },
+];
+
+const manufacturingLinks = [
+  { label: "Injection Moulding", href: "/injection-moulding" },
+  { label: "Assembly Operations", href: "/assembly" },
+  { label: "Packaging & Traceability", href: "/packaging-traceability" },
+  { label: "Manufacturing Capabilities", href: "/manufacturing-capabilities" },
+];
 
 const XIcon = ({ size = 18 }: { size?: number }) => (
   <svg
@@ -15,6 +32,13 @@ const XIcon = ({ size = 18 }: { size?: number }) => (
   </svg>
 );
 
+const socialLinks = [
+  { href: site.social.facebook, label: "Facebook", icon: <FaFacebook size={14} /> },
+  { href: site.social.linkedin, label: "LinkedIn", icon: <FaLinkedin size={14} /> },
+  { href: site.social.instagram, label: "Instagram", icon: <FaInstagram size={14} /> },
+  { href: site.social.x, label: "X", icon: <XIcon size={12} /> },
+].filter((l) => l.href);
+
 export const Footer = () => {
   return (
     <footer className="w-full flex flex-col">
@@ -25,14 +49,19 @@ export const Footer = () => {
 
             {/* Left Column: Logo + Company Info */}
             <div className="lg:col-span-4 xl:col-span-4 flex flex-col gap-5 lg:gap-6">
-              <div className="flex items-center">
+              <div className="flex flex-col items-start gap-2">
                 <Image
                   src="/shreelogowhite.png"
                   alt="SBB Mouldings logo"
-                  width={450}
-                  height={180}
+                  width={1010}
+                  height={453}
                   className="h-16 w-auto object-contain object-left sm:h-20 lg:h-24"
                 />
+                {site.showTaglineWithLogo && (
+                  <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.22em] text-primary-foreground/90">
+                    {site.tagline}
+                  </p>
+                )}
               </div>
               
               <p className="text-fluid-16 font-ce text-primary-foreground leading-relaxed max-w-sm">
@@ -49,54 +78,13 @@ export const Footer = () => {
                   Quick Links
                 </h4>
                 <ul className="flex flex-col gap-2.5 text-fluid-16 leading-snug text-primary-foreground tracking-normal font-ce">
-                  <li>
-                    <Link
-                      href="/about-us"
-                      className="hover:text-white transition-colors"
-                    >
-                      About Us
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="#"
-                      className="hover:text-white transition-colors"
-                    >
-                      Manufacturing
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="#"
-                      className="hover:text-white transition-colors"
-                    >
-                      Industries
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="#"
-                      className="hover:text-white transition-colors"
-                    >
-                      Gallery
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/blog"
-                      className="hover:text-white transition-colors"
-                    >
-                      Blog
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/contact-us"
-                      className="hover:text-white transition-colors"
-                    >
-                      Contact Us
-                    </Link>
-                  </li>
+                  {quickLinks.map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href} className="hover:text-white transition-colors">
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </div>
 
@@ -106,38 +94,13 @@ export const Footer = () => {
                   Manufacturing
                 </h4>
                 <ul className="flex flex-col gap-2.5 text-fluid-16 leading-snug text-primary-foreground font-ce">
-                  <li>
-                    <Link
-                      href="/injection-moulding"
-                      className="hover:text-white transition-colors"
-                    >
-                      Injection Moulding
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/assembly"
-                      className="hover:text-white transition-colors"
-                    >
-                      Assembly Operations
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="/packaging-tracebility"
-                      className="hover:text-white transition-colors"
-                    >
-                      Packaging & Traceability
-                    </Link>
-                  </li>
-                  <li>
-                    <Link
-                      href="manufacturing-capabilities"
-                      className="hover:text-white transition-colors"
-                    >
-                      Manufacturing Capabilities
-                    </Link>
-                  </li>
+                  {manufacturingLinks.map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href} className="hover:text-white transition-colors">
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </div>
 
@@ -145,43 +108,33 @@ export const Footer = () => {
               <div className="lg:col-span-5 flex flex-col gap-5 lg:gap-6">
                 <h4 className="text-fluid-24 font-semibold text-primary-foreground">Contact Us</h4>
                 <div className="flex flex-col gap-3.5 text-fluid-16 leading-snug text-primary-foreground">
-                  <span className="font-semibold text-primary-foreground">
+                  <h5 className="font-semibold text-primary-foreground">
                     Manufacturing Locations
-                  </span>
+                  </h5>
 
                   <div className="flex flex-col gap-3 text-white text-sm">
-                    {/* Location 1 */}
-                    <div className="flex items-start gap-2.5">
-                      <SolidLocationBuildingIcon className="shrink-0 mt-0.5" size={18} />
-                      <span className="leading-snug">
-                        84 km Stone, Sangwari Jarthal Road<br />
-                        Bawal, Rewari, Haryana – 123501
-                      </span>
-                    </div>
+                    {listedUnits.map((u) => (
+                      <div key={u.id} className="flex items-start gap-2.5">
+                        <SolidLocationBuildingIcon className="shrink-0 mt-0.5" size={18} />
+                        <span className="leading-snug">
+                          {u.street}
+                          <br />
+                          {u.locality}, {u.district}, {u.region} – {u.postalCode}
+                        </span>
+                      </div>
+                    ))}
 
-                    {/* Location 2 */}
-                    <div className="flex items-start gap-2.5">
-                      <SolidLocationBuildingIcon className="shrink-0 mt-0.5" size={18} />
-                      <span>Plot No. 8 & 9, Sector 3, HSIIDC Bawal</span>
-                    </div>
+                    {site.phone && (
+                      <a href={`tel:${site.phone}`} className="flex items-center gap-2.5 pt-1 hover:underline">
+                        <SolidPhoneIcon className="shrink-0" size={16} />
+                        <span>{site.phoneDisplay || site.phone}</span>
+                      </a>
+                    )}
 
-                    {/* Location 3 */}
-                    <div className="flex items-start gap-2.5">
-                      <SolidLocationBuildingIcon className="shrink-0 mt-0.5" size={18} />
-                      <span>Plot No. 58, Sector 14, HSIIDC Bawal</span>
-                    </div>
-
-                    {/* Phone */}
-                    <div className="flex items-center gap-2.5 pt-1">
-                      <SolidPhoneIcon className="shrink-0" size={16} />
-                      <span>+91 98765-43210</span>
-                    </div>
-
-                    {/* Email */}
-                    <div className="flex items-center gap-2.5">
+                    <a href={`mailto:${site.email}`} className="flex items-center gap-2.5 hover:underline">
                       <SolidMailIcon className="shrink-0" size={16} />
-                      <span>info@sbbmoulding.com</span>
-                    </div>
+                      <span>{site.email}</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -194,37 +147,23 @@ export const Footer = () => {
       {/* Bottom Sub-Footer Bar */}
       <div className="w-full bg-white border-t border-gray-100 py-4 text-text-secondary">
         <div className="section-container flex flex-col sm:flex-row justify-between items-center gap-4 text-fluid-16 text-center sm:text-left">
-          <p>© 2026 SBB Mouldings Pvt. Ltd. All Rights Reserved.</p>
-          <div className="flex items-center justify-center gap-2.5">
-            <Link
-              href="#"
-              aria-label="Facebook"
-              className="w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center hover:opacity-90 transition-opacity"
-            >
-              <FaFacebook size={14} />
-            </Link>
-            <Link
-              href="#"
-              aria-label="LinkedIn"
-              className="w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center hover:opacity-90 transition-opacity"
-            >
-              <FaLinkedin size={14} />
-            </Link>
-            <Link
-              href="#"
-              aria-label="Instagram"
-              className="w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center hover:opacity-90 transition-opacity"
-            >
-              <FaInstagram size={14} />
-            </Link>
-            <Link
-              href="#"
-              aria-label="X"
-              className="w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center hover:opacity-90 transition-opacity"
-            >
-              <XIcon size={12} />
-            </Link>
-          </div>
+          <p>© {new Date().getFullYear()} {site.legalName} All Rights Reserved.</p>
+          {socialLinks.length > 0 && (
+            <div className="flex items-center justify-center gap-2.5">
+              {socialLinks.map(({ href, label, icon }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`SBB Mouldings on ${label}`}
+                  className="w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center hover:opacity-90 transition-opacity"
+                >
+                  {icon}
+                </a>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </footer>

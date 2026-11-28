@@ -145,6 +145,8 @@ function CapabilitiesCarousel({ capabilities }: CapabilitiesCarouselProps) {
             return (
               <div
                 key={`${item.id}-${index}`}
+                // copies only exist for the infinite loop
+                aria-hidden={index >= capabilities.length || undefined}
                 onClick={() => scrollTo(index)}
                 className="flex-[0_0_78%] sm:flex-[0_0_46%] md:flex-[0_0_38%] lg:flex-[0_0_30%] xl:flex-[0_0_26%] pl-4 min-w-0"
               >

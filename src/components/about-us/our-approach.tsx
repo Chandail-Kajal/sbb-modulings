@@ -148,7 +148,7 @@ export function OurApproach() {
               Our Approach
             </span>
             <h2 className="mt-1 text-4xl xl:text-5xl font-extrabold text-[#22252a] leading-tight tracking-[-0.03em]">
-              Understand. Engineer.
+              Understand. Engineer.{" "}
               <br />
               Manufacture. Deliver.
             </h2>
@@ -185,7 +185,7 @@ export function OurApproach() {
               Our Approach
             </span>
             <h2 className="mt-1 text-3xl sm:text-4xl font-extrabold text-[#22252a] leading-tight tracking-tight">
-              Understand. Engineer.
+              Understand. Engineer.{" "}
               <br />
               Manufacture. Deliver.
             </h2>

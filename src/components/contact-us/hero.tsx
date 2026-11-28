@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import {
   User,
@@ -9,8 +9,14 @@ import {
   Cog,
   MessageSquare,
   Send,
+  Paperclip,
+  CheckCircle2,
+  AlertCircle,
 } from "lucide-react";
 import { Section } from "../Section";
+import { ENQUIRY_TYPES, ENQUIRY_TYPE_VALUES, ATTACHMENT } from "@/lib/enquiry";
+import { useEnquirySubmit } from "@/lib/useEnquirySubmit";
+import { site } from "@/lib/site";
 
 const inputBase =
   "w-full h-14 rounded-xl bg-[#E8E8E8] border border-neutral-300/60 pl-12 pr-4 text-neutral-800 outline-none transition focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100";
@@ -22,6 +28,17 @@ const iconBase =
   "pointer-events-none absolute left-4 text-neutral-500 transition-colors peer-focus:text-blue-500";
 
 export default function ContactUsSection() {
+  const { state, error, submit, reset } = useEnquirySubmit("contact");
+  const [enquiryType, setEnquiryType] = useState("quote");
+  const [fileName, setFileName] = useState("");
+
+  // Buttons across the site link here with ?enquiry=<type> to preset the form.
+  useEffect(() => {
+    const t = new URLSearchParams(window.location.search).get("enquiry");
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (t && ENQUIRY_TYPE_VALUES.includes(t)) setEnquiryType(t);
+  }, []);
+
   return (
     <Section disablePaddingY className="pt-24">
       <div className="section-container mx-auto space-y-12">
@@ -50,17 +67,33 @@ export default function ContactUsSection() {
         {/* ================= Content Grid ================= */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch pt-14">
           {/* Form Card */}
-          <div className="lg:col-span-8 bg-[#FBFBFB] border border-neutral-200 rounded-[28px] p-6 sm:p-10 flex flex-col justify-between shadow-sm">
-            <form onSubmit={(e) => e.preventDefault()} className="space-y-6">
+          <div className="relative lg:col-span-8 bg-[#FBFBFB] border border-neutral-200 rounded-[28px] p-6 sm:p-10 flex flex-col justify-between shadow-sm">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                submit(e.currentTarget).then(() => setFileName(""));
+              }}
+              className="space-y-6"
+              noValidate={false}
+            >
+              {/* Honeypot — hidden from people, catches spam bots */}
+              <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+                <label htmlFor="website_url">Website</label>
+                <input id="website_url" name="website_url" type="text" tabIndex={-1} autoComplete="off" />
+              </div>
               {/* Row 1: Name & Company Name */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div className="space-y-2">
                   <label htmlFor="name" className={labelBase}>
-                    Name
+                    Name <span className="text-red-600">*</span>
                   </label>
                   <div className="relative flex items-center">
                     <input
                       id="name"
+                      name="name"
+                      required
+                      maxLength={120}
+                      autoComplete="name"
                       type="text"
                       placeholder="Your full name"
                       className={`peer ${inputBase}`}
@@ -76,6 +109,9 @@ export default function ContactUsSection() {
                   <div className="relative flex items-center">
                     <input
                       id="company"
+                      name="company"
+                      maxLength={160}
+                      autoComplete="organization"
                       type="text"
                       placeholder="Your company"
                       className={`peer ${inputBase}`}
@@ -89,11 +125,15 @@ export default function ContactUsSection() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div className="space-y-2">
                   <label htmlFor="email" className={labelBase}>
-                    Email Address
+                    Email Address <span className="text-red-600">*</span>
                   </label>
                   <div className="relative flex items-center">
                     <input
                       id="email"
+                      name="email"
+                      required
+                      maxLength={160}
+                      autoComplete="email"
                       type="email"
                       placeholder="you@company.com"
                       className={`peer ${inputBase}`}
@@ -104,13 +144,18 @@ export default function ContactUsSection() {
 
                 <div className="space-y-2">
                   <label htmlFor="phone" className={labelBase}>
-                    Phone Number
+                    Phone Number <span className="text-red-600">*</span>
                   </label>
                   <div className="relative flex items-center">
                     <input
                       id="phone"
+                      name="phone"
+                      required
+                      maxLength={20}
+                      pattern="[+()0-9\s\-]{7,20}"
+                      autoComplete="tel"
                       type="tel"
-                      placeholder="+91 98765 43210"
+                      placeholder="+91"
                       className={`peer ${inputBase}`}
                     />
                     <Phone size={20} className={iconBase} />
@@ -118,18 +163,25 @@ export default function ContactUsSection() {
                 </div>
               </div>
 
-              {/* Row 3: Machine Type */}
+              {/* Row 3: Enquiry type (preset from ?enquiry=) */}
               <div className="space-y-2">
-                <label htmlFor="machine" className={labelBase}>
-                  Machine Type
+                <label htmlFor="enquiryType" className={labelBase}>
+                  Enquiry Type
                 </label>
                 <div className="relative flex items-center">
-                  <input
-                    id="machine"
-                    type="text"
-                    placeholder="e.g. 150T injection moulding"
-                    className={`peer ${inputBase}`}
-                  />
+                  <select
+                    id="enquiryType"
+                    name="enquiryType"
+                    value={enquiryType}
+                    onChange={(e) => setEnquiryType(e.target.value)}
+                    className={`peer appearance-none ${inputBase}`}
+                  >
+                    {ENQUIRY_TYPES.map((t) => (
+                      <option key={t.value} value={t.value}>
+                        {t.label}
+                      </option>
+                    ))}
+                  </select>
                   <Cog size={20} className={iconBase} />
                 </div>
               </div>
@@ -137,13 +189,16 @@ export default function ContactUsSection() {
               {/* Row 4: Message */}
               <div className="space-y-2">
                 <label htmlFor="message" className={labelBase}>
-                  Message
+                  Message <span className="text-red-600">*</span>
                 </label>
                 <div className="relative">
                   <textarea
                     id="message"
+                    name="message"
+                    required
+                    maxLength={5000}
                     rows={6}
-                    placeholder="Tell us about your requirement..."
+                    placeholder="Part details, material, expected volumes, timelines…"
                     className="peer w-full rounded-xl bg-[#E8E8E8] border border-neutral-300/60 py-4 pl-12 pr-4 text-neutral-800 outline-none resize-none transition focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100"
                   />
                   <MessageSquare
@@ -153,14 +208,79 @@ export default function ContactUsSection() {
                 </div>
               </div>
 
+              {/* Row 5: Optional attachment (drawings) */}
+              <div className="space-y-2">
+                <label htmlFor="attachment" className={labelBase}>
+                  Drawing or Specification{" "}
+                  <span className="text-base font-normal text-neutral-500">(optional)</span>
+                </label>
+                <label
+                  htmlFor="attachment"
+                  className="flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed border-neutral-300 bg-white px-4 py-4 text-neutral-600 transition hover:border-blue-500"
+                >
+                  <Paperclip size={20} className="shrink-0 text-neutral-500" />
+                  <span className="truncate">
+                    {fileName || "PDF, image, DWG/DXF or STEP — up to 10 MB"}
+                  </span>
+                </label>
+                <input
+                  id="attachment"
+                  name="attachment"
+                  type="file"
+                  accept={ATTACHMENT.extensions.join(",")}
+                  className="sr-only"
+                  onChange={(e) => setFileName(e.target.files?.[0]?.name || "")}
+                />
+              </div>
+
+              {/* Status */}
+              <div aria-live="polite">
+                {state === "success" && (
+                  <p className="flex items-start gap-2 rounded-xl bg-green-50 p-4 text-green-800">
+                    <CheckCircle2 size={20} className="mt-0.5 shrink-0" />
+                    <span>
+                      Thank you — your enquiry has been sent. Our team will get back to you shortly.{" "}
+                      <button type="button" onClick={reset} className="underline">
+                        Send another
+                      </button>
+                    </span>
+                  </p>
+                )}
+                {state === "error" && (
+                  <p className="flex items-start gap-2 rounded-xl bg-red-50 p-4 text-red-800">
+                    <AlertCircle size={20} className="mt-0.5 shrink-0" />
+                    <span>{error}</span>
+                  </p>
+                )}
+              </div>
+
               {/* Submit Button */}
               <button
                 type="submit"
-                className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#3B82F6] to-[#1560BD] hover:from-[#2563EB] hover:to-[#104899] text-white font-semibold text-base shadow-md transition-all active:scale-[0.99] flex items-center justify-center gap-2.5"
+                disabled={state === "sending"}
+                className="disabled:opacity-60 disabled:cursor-wait w-full py-3.5 rounded-xl bg-gradient-to-r from-[#3B82F6] to-[#1560BD] hover:from-[#2563EB] hover:to-[#104899] text-white font-semibold text-base shadow-md transition-all active:scale-[0.99] flex items-center justify-center gap-2.5"
               >
                 <Send size={20} />
-                <span className="tracking-wide">Send Message</span>
+                <span className="tracking-wide">
+                  {state === "sending" ? "Sending…" : "Send Message"}
+                </span>
               </button>
+
+              <p className="text-sm text-neutral-500">
+                Prefer email? Write to{" "}
+                <a href={`mailto:${site.email}`} className="font-medium text-[#0B57D0] underline">
+                  {site.email}
+                </a>
+                {site.phone && (
+                  <>
+                    {" "}or call{" "}
+                    <a href={`tel:${site.phone}`} className="font-medium text-[#0B57D0] underline">
+                      {site.phoneDisplay || site.phone}
+                    </a>
+                  </>
+                )}
+                .
+              </p>
             </form>
           </div>
 
@@ -168,7 +288,7 @@ export default function ContactUsSection() {
           <div className="lg:col-span-4 min-h-140 lg:min-h-160 rounded-[28px] overflow-hidden relative shadow-sm">
             <Image
               src="/contact-us.jpg"
-              alt="Assembly process"
+              alt="Assembly line at SBB Mouldings"
               fill
               className="object-cover"
               priority

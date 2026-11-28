@@ -34,9 +34,9 @@ export default function WhatWeBuild() {
         <p className="text-fluid-29 font-light text-neutral-500 tracking-tight mb-2">
           Products / Our Work
         </p>
-        <h2 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-relaxed">
+        <h1 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-relaxed">
           What We Build
-        </h2>
+        </h1>
         <div className="mt-6 w-full space-y-4 text-fluid-18 text-neutral-600 font-normal leading-relaxed font-ce">
           <p>
             A look at the components and assemblies moving through our

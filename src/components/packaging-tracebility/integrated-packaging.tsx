@@ -8,6 +8,7 @@ interface PackagingCard {
   id: string;
   title: string;
   desc: string;
+  image: string;
 }
 
 const cards: PackagingCard[] = [
@@ -15,21 +16,29 @@ const cards: PackagingCard[] = [
     id: "01",
     title: "Complete Box-Packed Units",
     desc: "Where required, finished assemblies can be prepared as complete box-packed units, ready for handling and dispatch.",
+    // TODO(SBB): photo of box-packed finished units
+    image: "/packaging/image1.jpg",
   },
   {
     id: "02",
     title: "MRP Labelling",
     desc: "MRP labelling can be incorporated into the packaging process according to applicable product requirements.",
+    // TODO(SBB): photo of an MRP label on a finished box
+    image: "/packaging/image1.jpg",
   },
   {
     id: "03",
     title: "Barcode Printing",
-    desc: "Barcode printing supports product identification and retains important data produced even information through the production and packaging process.",
+    desc: "Barcode printing identifies each unit and keeps its production and packaging data traceable from line to dispatch.",
+    // TODO(SBB): photo of barcode printing / scanning
+    image: "/packaging/image1.jpg",
   },
   {
     id: "04",
     title: "Product Traceability",
     desc: "Traceability processes help ensure that every product carries relevant production and identification information, supporting controlled manufacturing operations.",
+    // TODO(SBB): photo of traceability records / labelled finished goods
+    image: "/packaging/image1.jpg",
   },
 ];
 
@@ -99,7 +108,7 @@ export function IntegratedPackaging() {
         {/* Section Heading */}
         <div className="text-left mb-8 sm:mb-12">
           <h2 className="text-fluid-40 font-bold text-[#23272e] leading-[1.12] tracking-tight">
-            Integrated Packaging
+            Integrated Packaging{" "}
             <br />
             Solutions
           </h2>
@@ -149,7 +158,7 @@ export function IntegratedPackaging() {
                   }`}
                 >
                   <Image
-                    src="/packaging/image1.jpg"
+                    src={card.image}
                     alt={card.title}
                     fill
                     priority={isRightActive || isLeftInactive}

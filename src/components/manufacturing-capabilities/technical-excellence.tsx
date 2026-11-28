@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowRight, Box, Factory, Settings } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Section } from "../Section";
@@ -10,6 +11,7 @@ interface FeatureItem {
   imageSrc: string;
   imageAlt: string;
   icon: LucideIcon;
+  href: string;
 }
 
 const features: FeatureItem[] = [
@@ -17,10 +19,11 @@ const features: FeatureItem[] = [
     id: "advanced-infrastructure",
     title: "Advanced Infrastructure",
     description:
-      "Three manufacturing units in Bawal, Rewari — totaling roughly 10,300 sqm — combining dedicated moulding halls, assembly lines and finished-goods warehousing under one group, with a 25-ton overhead crane for large tool and component handling.",
-    imageSrc: "/advanced-infrastructure.png",
-    imageAlt: "Advanced Infrastructure",
+      "Four manufacturing units in Bawal, Rewari, combining dedicated moulding halls, assembly lines and finished-goods warehousing under one group, with a 25-ton overhead crane for large tool and component handling.",
+    imageSrc: "/advanced-infrastructure.jpg",
+    imageAlt: "SBB Mouldings production hall with injection moulding machines",
     icon: Factory,
+    href: "/about-us",
   },
   {
     id: "flexible-production",
@@ -28,8 +31,9 @@ const features: FeatureItem[] = [
     description:
       "A 29-machine fleet spanning 90 to 2,800 tons means production runs — from small precision parts to the largest automotive and HVAC components — can be matched to the right press size rather than a one-size-fits-all approach.",
     imageSrc: "/flexible-production.jpg",
-    imageAlt: "Flexible Production",
+    imageAlt: "Injection moulding machines of different tonnage",
     icon: Settings,
+    href: "/injection-moulding",
   },
   {
     id: "integrated-capabilities",
@@ -37,8 +41,9 @@ const features: FeatureItem[] = [
     description:
       "Moulding, assembly, packaging, warehousing and quality inspection all run within the same group, so a program moves from raw material to boxed, traceable finished goods without leaving our facilities.",
     imageSrc: "/integrated-capabilities.jpg",
-    imageAlt: "Integrated Capabilities",
+    imageAlt: "Assembly and packaging of finished goods",
     icon: Box,
+    href: "/assembly",
   },
 ];
 
@@ -127,13 +132,13 @@ export default function Tec() {
                   </p>
 
                   <div className="mt-auto flex justify-end pt-6">
-                    <button
-                      type="button"
+                    <Link
+                      href={feature.href}
                       aria-label={`Learn more about ${feature.title}`}
                       className="flex h-12 w-12 items-center justify-center rounded-full bg-[#e6effc] text-[#0052cc] transition-colors hover:bg-[#0052cc] hover:text-white"
                     >
                       <ArrowRight className="h-5 w-5" />
-                    </button>
+                    </Link>
                   </div>
                 </div>
               </article>

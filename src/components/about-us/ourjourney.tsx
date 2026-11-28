@@ -95,27 +95,30 @@ export function OurJourney() {
             Our Journey
           </p>
           <h2 className="text-fluid-40 font-extrabold leading-none tracking-tight">
-            <span className="text-[#212529] block">Growing Through</span>
+            <span className="text-[#212529] block">Growing Through</span>{" "}
             <span className="text-[#0052cc] block">
               Manufacturing Excellence
             </span>
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-14 items-center mb-16 lg:mb-20 min-h-55">
-          <div className="md:col-span-4 flex items-center justify-start">
-            <div className="w-full max-w-85 aspect-16/10 bg-[#d9d9d9] rounded-md relative overflow-hidden shadow-sm">
-              {activeItem.imageSrc && (
+          {/* Milestone photo — only shown when one is set (TODO(SBB): add photos). */}
+          {activeItem.imageSrc && (
+            <div className="md:col-span-4 flex items-center justify-start">
+              <div className="w-full max-w-85 aspect-16/10 bg-[#d9d9d9] rounded-md relative overflow-hidden shadow-sm">
                 <Image
                   src={activeItem.imageSrc}
                   alt={activeItem.title}
                   fill
                   className="object-cover"
                 />
-              )}
+              </div>
             </div>
-          </div>
+          )}
 
-          <div className="md:col-span-8 flex flex-col justify-center max-w-xl">
+          <div
+            className={`${activeItem.imageSrc ? "md:col-span-8" : "md:col-span-12"} flex flex-col justify-center max-w-xl`}
+          >
             <h3 className="text-fluid-40 font-bold text-[#212529] tracking-tight font-ce">
               {activeItem.title}
             </h3>
@@ -151,6 +154,7 @@ export function OurJourney() {
                 return (
                   <button
                     key={index}
+                    type="button"
                     onClick={() => setActiveIndex(index)}
                     aria-label={`Go to ${item.title}`}
                     className="relative z-10 flex items-center justify-center p-2 focus:outline-none transition-all"

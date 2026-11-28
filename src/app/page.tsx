@@ -13,14 +13,25 @@ import { StrategicFacilities } from "@/components/StrategicFacilities";
 import { CtaBanner } from "@/components/CtaBanner";
 import { Footer } from "@/components/Footer";
 import Faq from "@/components/faq";
+import { site, pad2 } from "@/lib/site";
+import { JsonLd, faqSchema } from "@/lib/seo";
+import { faqs as homeFaqs } from "@/components/faq.data";
 
-const metricsData = [
-  { title: "2018", subtitle: "Established" },
-  { title: "45+", subtitle: "Professionals" },
-  { title: "2800 Ton", subtitle: "Maximum Machine Capacity" },
-  { title: "03", subtitle: "Manufacturing Units" },
-  { title: "18+", subtitle: "Large Moulding Machines" },
-  { title: "20+", subtitle: "Client Company" },
+const { stats } = site;
+
+// Values come from src/lib/site.ts (single source of truth).
+const metricsData: { title: string; subtitle: string; wide?: boolean }[] = [
+  { title: stats.established, subtitle: "Established" },
+  { title: `${stats.professionals}+`, subtitle: "Professionals" },
+  { title: `${stats.maxTonnage} Ton`, subtitle: "Maximum Machine Capacity" },
+  { title: pad2(stats.units), subtitle: "Manufacturing Units" },
+  { title: `${stats.mouldingMachines}+`, subtitle: "Moulding Machines" },
+  { title: pad2(stats.assemblyLines), subtitle: "Assembly Lines" },
+  {
+    title: `${stats.clients}+`,
+    subtitle: "Direct & Indirect Clients · Automotive / Non-Automotive",
+    wide: true,
+  },
 ];
 
 /* ---------- helpers ---------- */
@@ -61,10 +72,20 @@ function CountUp({ value, start }: { value: string; start: boolean }) {
   const isYear = target >= 1900 && target <= 2100;
   const skip = !match || isYear;
 
-  const [current, setCurrent] = useState(skip ? target : 0);
+  // Start from the real value so the server-rendered HTML (what search engines
+  // and AI tools read) shows the actual number, not "00".
+  const [current, setCurrent] = useState(target);
+  const [armed, setArmed] = useState(false);
 
   useEffect(() => {
-    if (skip || !start) return;
+    if (skip || start || armed) return;
+    // Below the fold and not yet seen: reset to 0 so it can count up.
+    setCurrent(0);
+    setArmed(true);
+  }, [skip, start, armed]);
+
+  useEffect(() => {
+    if (skip || !start || !armed) return;
 
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) {
@@ -84,7 +105,7 @@ function CountUp({ value, start }: { value: string; start: boolean }) {
     };
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
-  }, [start, skip, target]);
+  }, [start, skip, target, armed]);
 
   if (!match) return <>{value}</>;
   // keep leading zeros, e.g. "03"
@@ -100,6 +121,7 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen w-full flex flex-col overflow-x-hidden">
+      <JsonLd data={faqSchema(homeFaqs)} />
       <Header />
 
       <Hero />
@@ -112,18 +134,23 @@ export default function HomePage() {
               ref={intro.ref}
               className={`flex flex-col gap-5 ${reveal(intro.inView)}`}
             >
-              <h4 className="text-fluid-40 font-bold leading-[1.05] text-text-primary">
+              <p className="text-fluid-16 font-semibold uppercase tracking-[0.22em] text-primary">
+                {site.name} — {site.tagline}
+              </p>
+              <h1 className="text-fluid-40 font-bold leading-[1.05] text-text-primary">
                 Built on Engineering. Driven by{" "}
                 <span className="text-primary lg:block">
                   Manufacturing Excellence.
                 </span>
-              </h4>
+              </h1>
 
               <p className="max-w-[60ch] text-fluid-16 font-medium leading-relaxed text-text-primary/80">
                 SBB Mouldings delivers high-precision injection moulding and
                 assembly solutions for the automotive, HVAC, white goods and
-                industrial sectors — from a 29-machine, 90–2,800 ton fleet across
-                three Haryana facilities.
+                industrial sectors — from a {stats.mouldingMachines}+ machine fleet of
+                up to {stats.maxTonnage.toLocaleString("en-IN")} tons and{" "}
+                {stats.assemblyLines} assembly lines across four manufacturing
+                units in Bawal, Haryana.
               </p>
             </div>
 
@@ -137,7 +164,7 @@ export default function HomePage() {
               between SB Felts (India) Pvt Ltd and Panipat Texo Fabs Pvt Ltd,
               bringing together decades of automotive component and industrial
               manufacturing experience under one roof. What began as a single
-              injection moulding unit has grown into a three-facility operation
+              injection moulding unit has grown into a four-unit operation
               combining high-tonnage moulding, dedicated assembly lines and
               finished-goods warehousing — built to support demanding,
               high-volume OEM production programs from prototype to mass
@@ -150,7 +177,7 @@ export default function HomePage() {
             <div className="rounded-2xl border border-black/10 bg-white/60 p-3 shadow-sm backdrop-blur sm:p-4 dark:border-white/10 dark:bg-white/5">
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
                 {metricsData.map((item, i) => (
-                  <MetricBlock key={item.title} index={i} {...item} />
+                  <MetricBlock key={item.subtitle} index={i} {...item} />
                 ))}
               </div>
             </div>
@@ -182,10 +209,12 @@ const MetricBlock = ({
   title,
   subtitle,
   index = 0,
+  wide = false,
 }: {
   title: string;
   subtitle: string;
   index?: number;
+  wide?: boolean;
 }) => {
   const { ref, inView } = useInView<HTMLDivElement>();
 
@@ -193,7 +222,7 @@ const MetricBlock = ({
     <div
       ref={ref}
       style={{ transitionDelay: inView ? `${index * 80}ms` : "0ms" }}
-      className={`group relative cursor-default overflow-hidden rounded-xl border border-transparent p-3 text-left font-neue
+      className={`group relative cursor-default overflow-hidden rounded-xl border border-transparent p-3 text-left font-neue ${wide ? "col-span-2 sm:col-span-3 lg:col-span-2 xl:col-span-3" : ""}
         hover:-translate-y-1 hover:border-primary/30 hover:bg-primary/5 hover:shadow-lg
         ${reveal(inView)}`}
     >
@@ -201,10 +230,10 @@ const MetricBlock = ({
       <span className="absolute left-0 top-0 h-full w-1 origin-top scale-y-0 bg-primary transition-transform duration-300 group-hover:scale-y-100" />
 
       <div className="flex flex-col items-start gap-1">
-        <h4 className="text-fluid-40 font-bold tabular-nums text-text-primary transition-colors duration-300 group-hover:text-primary">
+        <p className="text-fluid-40 font-bold tabular-nums text-text-primary transition-colors duration-300 group-hover:text-primary">
           <CountUp value={title} start={inView} />
-        </h4>
-        <p className="text-fluid-16 font-normal leading-none text-text-muted">
+        </p>
+        <p className="text-fluid-16 font-normal leading-snug text-text-muted">
           {subtitle}
         </p>
       </div>

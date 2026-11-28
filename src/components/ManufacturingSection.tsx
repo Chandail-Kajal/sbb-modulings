@@ -25,10 +25,10 @@ export const ManufacturingCarousel = () => {
       link: "/assembly"
     },
     {
-      image: "card_3.png",
+      image: "card_3.jpg",
       title: "Manufacturing Capabilities",
       description:
-        "Three purpose-built facilities in Bawal, Rewari, including a 25-ton overhead crane and dedicated finished-goods warehousing",
+        "Four manufacturing units in Bawal, Rewari, including a 25-ton overhead crane and dedicated finished-goods warehousing",
       link: "/manufacturing-capabilities",
     },
     {
@@ -36,7 +36,7 @@ export const ManufacturingCarousel = () => {
       title: "Quality & Traceability",
       description:
         "ISO 9001:2015 and IATF 16949:2016 certified processes, with full component traceability, MRP labelling and barcode-based tracking on every shipment.",
-      link: "/packaging-tracebility"
+      link: "/packaging-traceability"
     },
   ];
 
@@ -104,6 +104,8 @@ export const ManufacturingCarousel = () => {
                 ].map((card, index) => (
                   <div
                     key={`${card.image}-${index}`}
+                    // second copy only exists for the infinite loop
+                    aria-hidden={index >= advanceManufacturingSectionCards.length || undefined}
                     className="
                       min-w-0
                       flex-[0_0_85%]

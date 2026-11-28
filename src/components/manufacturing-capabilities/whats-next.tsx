@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import { Section } from "../Section";
 
@@ -36,12 +37,12 @@ export default function WhatsNext() {
               </p>
 
               <div className="pt-3 flex flex-wrap gap-3.5 items-center">
-                <button className="bg-white text-[#1d4ed8] hover:bg-slate-50 text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-colors cursor-pointer">
-                  Request A Quote
-                </button>
-                <button className="bg-white text-[#1d4ed8] hover:bg-slate-50 text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-colors cursor-pointer">
-                  Contact Our Team
-                </button>
+                <Link href="/contact-us?enquiry=quote" className="bg-white text-[#1d4ed8] hover:bg-slate-50 text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-colors cursor-pointer inline-block text-center">
+Request a Quote
+</Link>
+                <Link href="/contact-us" className="bg-white text-[#1d4ed8] hover:bg-slate-50 text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition-colors cursor-pointer inline-block text-center">
+Contact Our Team
+</Link>
               </div>
             </div>
 
@@ -51,7 +52,7 @@ export default function WhatsNext() {
                 width={1280}
                 src={"/manufacturing-capabilities/puzzle.png"}
                 className="h-full max-h-48 sm:max-h-60 md:max-h-72 w-auto object-contain"
-                alt="puzzle"
+                alt=""
               />
             </div>
           </div>

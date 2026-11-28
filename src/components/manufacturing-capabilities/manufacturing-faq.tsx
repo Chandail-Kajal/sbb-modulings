@@ -1,41 +1,12 @@
 "use client";
+import { faqs } from "./manufacturing-faq.data";
 
 import { useState } from "react";
 import { Section } from "../Section";
 
 
-interface FaqItem {
-  id: string;
-  question: string;
-  answer: string;
-}
 
-const faqs: FaqItem[] = [
-  {
-    id: "capabilities",
-    question: "What manufacturing capabilities does SBB Mouldings offer?",
-    answer:
-      "Integrated injection moulding (90–2,800 tons), dedicated assembly operations, quality inspection and finished-goods warehousing, all under one group.",
-  },
-  {
-    id: "facilities",
-    question: "How many facilities does SBB operate, and where?",
-    answer:
-      "Three, totaling roughly 10,300 sqm, all in Bawal, District Rewari, Haryana.",
-  },
-  {
-    id: "certifications",
-    question: "What quality certifications does SBB hold?",
-    answer:
-      "ISO 9001:2015 and IATF 16949:2016, certified by RINA Services S.p.A.",
-  },
-  {
-    id: "end-to-end",
-    question: "Can SBB manage a project from raw material to finished, packaged product?",
-    answer:
-      "Yes — moulding, assembly, packaging, warehousing and quality inspection all run within the same group, so a program moves from raw material to boxed, traceable finished goods without leaving our facilities.",
-  },
-];
+
 
 export default function ManufacturingFaq() {
   const [openId, setOpenId] = useState<string | null>(faqs[0].id);

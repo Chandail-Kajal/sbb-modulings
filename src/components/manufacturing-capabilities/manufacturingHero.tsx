@@ -97,7 +97,7 @@ export default function ManufacturingHero({
         >
           <span className="bg-linear-to-r from-[#59636d] via-[#85929E] to-[#4b5563] bg-clip-text text-transparent drop-shadow-sm pb-1">
             Manufacturing
-          </span>
+          </span>{" "}
 
           <span className="bg-linear-to-r from-[#1d63c6] via-[#2573e0] to-[#5190e8] bg-clip-text text-transparent drop-shadow-sm">
             Capabilities

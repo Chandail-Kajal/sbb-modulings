@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from "react";
 import { ChevronDown, ChevronUp, Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { site } from "@/lib/site";
 
 export const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -15,16 +16,16 @@ export const Header = () => {
     { label: "Manufacturing Capabilities", link: "/manufacturing-capabilities" },
     { label: "Injection Moulding", link: "/injection-moulding" },
     { label: "Assembly", link: "/assembly" },
-    { label: "Packaging and Tracing", link: "/packaging-tracebility" },
+    { label: "Packaging & Traceability", link: "/packaging-traceability" },
   ];
 
   const navItems = [
     { label: "Services", link: "/manufacturing-capabilities", isServices: true },
     { label: "About Us", link: "/about-us" },
     { label: "Quality & Certification", link: "/quality-certifications" },
-    { label: "Industries We Serve", link: "/industries" },
+    { label: "Industries & Clients", link: "/industries" },
     { label: "Our Work", link: "/our-work" },
-    { label: "Clients", link: "/clients" },
+    { label: "Careers", link: "/careers" },
     { label: "Contact Us", link: "/contact-us" },
   ];
 
@@ -46,20 +47,24 @@ export const Header = () => {
       <div className="section-container py-(--header-y)">
         <div className="w-full flex flex-row justify-between items-center gap-4">
           <div className="shrink-0 flex items-center">
-            <Link href="/">
+            <Link href="/" aria-label={`${site.name} — ${site.tagline} — home`} className="flex flex-col items-end">
               <Image
-                className="h-15 w-auto"
+                className={site.showTaglineWithLogo ? "h-11 sm:h-12 w-auto" : "h-15 w-auto"}
                 src="/shreelogo.svg"
-                height={150}
-                width={150}
-                alt="logo"
+                height={824}
+                width={3577}
+                alt="SBB Mouldings logo"
                 priority
-               
               />
+              {site.showTaglineWithLogo && (
+                <span className="-mt-0.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] text-primary leading-none">
+                  {site.tagline}
+                </span>
+              )}
             </Link>
           </div>
 
-          <nav className="hidden lg:flex flex-row justify-center items-center gap-6 text-fluid-16">
+          <nav aria-label="Main" className="hidden lg:flex flex-row justify-center items-center gap-5 xl:gap-6 text-fluid-16 whitespace-nowrap">
             {navItems.map((item) => {
               if (item.isServices) {
                 return (
@@ -117,16 +122,18 @@ export const Header = () => {
           </nav>
 
           <div className="hidden sm:flex items-center shrink-0 text-fluid-16">
-            <Link href="/contact-us">
-              <button className="font-medium rounded-lg bg-primary text-white p-2.5 px-6 hover:bg-primary-light transition-colors">
-                Request A Quote
-              </button>
+            <Link
+              href="/contact-us"
+              className="font-medium rounded-lg bg-primary text-white p-2.5 px-6 hover:bg-primary-light transition-colors whitespace-nowrap"
+            >
+              Request a Quote
             </Link>
           </div>
 
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={mobileMenuOpen}
             className="lg:hidden p-2 text-text-primary hover:text-primary focus:outline-none"
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -184,10 +191,12 @@ export const Header = () => {
               );
             })}
             <div className="pt-2">
-              <Link href="/contact-us" onClick={() => setMobileMenuOpen(false)}>
-                <button className="w-full text-fluid-16 font-medium rounded-lg bg-primary text-white p-3 px-4 hover:bg-primary-light transition-colors">
-                  Request A Quote
-                </button>
+              <Link
+                href="/contact-us"
+                onClick={() => setMobileMenuOpen(false)}
+                className="block w-full text-center text-fluid-16 font-medium rounded-lg bg-primary text-white p-3 px-4 hover:bg-primary-light transition-colors"
+              >
+                Request a Quote
               </Link>
             </div>
           </nav>

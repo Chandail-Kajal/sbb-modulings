@@ -44,7 +44,7 @@ export function Requirements() {
                         width={1920}
                         src="/injection-moulding/milling-machine.jpg"
                         className="h-100 object-cover"
-                        alt="Milling machine"
+                        alt="Injection moulding machine with material dryer and loader"
                     />
                 </div>
 

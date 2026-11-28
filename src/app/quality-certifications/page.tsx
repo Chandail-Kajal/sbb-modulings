@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Certificate } from "@/components/quality/certificates";
@@ -17,9 +18,9 @@ export default function QualityCertifications() {
           </p>
 
           {/* Main Headline */}
-          <h2 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-tight">
+          <h1 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-tight">
             Quality You Can Verify
-          </h2>
+          </h1>
 
           {/* Description Paragraphs */}
           <div className="mt-4 sm:mt-6 w-full space-y-4 text-fluid-18 text-neutral-600 font-normal leading-relaxed font-ce max-w-3xl">
@@ -33,12 +34,9 @@ export default function QualityCertifications() {
 
           {/* CTA Button */}
           <div className="mt-6 sm:mt-8">
-            <button
-              type="button"
-              className="px-6 py-3 rounded-lg bg-[#0052cc] text-white text-sm sm:text-base font-medium hover:bg-[#0041a3] transition-colors shadow-sm cursor-pointer"
-            >
-              Request A Quote
-            </button>
+            <Link href="/contact-us?enquiry=quote" className="px-6 py-3 rounded-lg bg-[#0052cc] text-white text-sm sm:text-base font-medium hover:bg-[#0041a3] transition-colors shadow-sm cursor-pointer inline-block text-center">
+Request a Quote
+</Link>
           </div>
         </div>
       </Section>

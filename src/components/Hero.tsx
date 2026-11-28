@@ -39,6 +39,8 @@ export const Hero = () => {
         ref={videoRef}
         src="/hero-video.mp4"
         playsInline
+        preload="none"
+        poster="/hero_thumbnail.jpg"
         onClick={handleVideoClick}
         onEnded={handleVideoEnded}
         className={`h-full w-full object-cover cursor-pointer ${
@@ -50,14 +52,23 @@ export const Hero = () => {
         <>
           <div
             onClick={handlePlay}
+            role="button"
+            tabIndex={0}
+            aria-label="Play factory video"
+            onKeyDown={(e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                handlePlay();
+              }
+            }}
             className="inset-0 absolute bg-black/10 flex flex-row justify-center items-center cursor-pointer z-10"
           >
             <CirclePlay className="text-white size-16 sm:size-24 stroke-1" />
           </div>
           <Image
             className="h-full w-full object-cover"
-            src="/hero_thumbnail.png"
-            alt="hero"
+            src="/hero_thumbnail.jpg"
+            alt="Injection moulding machines on the SBB Mouldings shop floor — play video"
             height={1080}
             width={1280}
             priority

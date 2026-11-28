@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -16,9 +17,9 @@ export default function OurWork() {
           <p className="text-fluid-29 font-light text-neutral-500 tracking-tight mb-2">
             Products / Our Work
           </p>
-          <h2 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-relaxed">
+          <h1 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-relaxed">
             What We Build
-          </h2>
+          </h1>
           <div className="mt-6 w-full space-y-4 text-fluid-18 text-neutral-600 font-normal leading-relaxed font-ce">
             <p>
               A look at the components and assemblies moving through our
@@ -111,7 +112,7 @@ export default function OurWork() {
         <div className="section-container">
           <div className="max-w-3xl">
             <h2 className="font-bold text-neutral-900 leading-none text-fluid-47">
-              Decorative panels
+              Cassette AC decorative panels
             </h2>
             <p className="mt-3 text-fluid-18 leading-snug text-neutral-500">
               A dedicated 150-part decorative panel assembly, built across 17
@@ -122,8 +123,8 @@ export default function OurWork() {
 
           <div className="relative mt-8 aspect-16/6 w-full overflow-hidden rounded-3xl">
             <Image
-              src="/products/decorativetiles.jpg"
-              alt="Three decorative inlaid panels with geometric patterns laid on a wooden floor"
+              src="/products/daikin.jpg"
+              alt="Cassette AC unit with its decorative front panel installed in a ceiling"
               fill
               className="object-cover"
               sizes="100vw"
@@ -159,12 +160,12 @@ export default function OurWork() {
                 our volumes up to 1400 units/day.
               </p>
               <div className="pt-2 flex sm:flex-row flex-col gap-4">
-                <button className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-                  Request a Product Catalogue
-                </button>
-                <button className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md">
-                  Discuss Your Component
-                </button>
+                <Link href="/contact-us?enquiry=catalogue" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Request a Product Catalogue
+</Link>
+                <Link href="/contact-us?enquiry=component" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+Discuss Your Component
+</Link>
               </div>
             </div>
 

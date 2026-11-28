@@ -17,7 +17,7 @@ export default function ManufacturingCapabilities() {
             <div className="relative w-full overflow-hidden mb-10">
                 <div className="relative w-full xl:h-120 lg:h-115 md:h-110 sm:h-100 h-95">
                     <Image
-                        src="/manufacturing-machine.png"
+                        src="/manufacturing-machine.jpg"
                         alt="Manufacturing facility and injection moulding machinery"
                         fill
                         priority

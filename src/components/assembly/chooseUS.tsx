@@ -93,7 +93,7 @@ export function WhyUs() {
               CHOOSE US
             </p>
             <h2 className="text-fluid-40 font-neue font-bold leading-none text-[#1e293b]">
-              Why <span className="text-[#0055b8]">SBB Moldings?</span>
+              Why <span className="text-[#0055b8]">SBB Mouldings?</span>
             </h2>
           </div>
 

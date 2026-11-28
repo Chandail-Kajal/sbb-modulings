@@ -22,7 +22,8 @@ interface Facility {
   pos?: { x: number; y: number };
 }
 
-// Real locations — all three are in Bawal, Rewari district, Haryana.
+// Real locations — all units are in Bawal, Rewari district, Haryana.
+// TODO(SBB): add Unit 4 here (name, address, lat/lng) once confirmed.
 const facilities: Facility[] = [
   {
     id: 1,
@@ -86,7 +87,7 @@ export const StrategicFacilities = () => {
       <div className="absolute inset-0">
         <Image
           src="/map-bg.jpg"
-          alt="map background"
+          alt=""
           fill
           className="object-cover"
           priority
@@ -103,7 +104,7 @@ export const StrategicFacilities = () => {
               Manufacturing Facilities
             </h2>
             <p className="text-fluid-16 text-text-secondary">
-              Three facilities across Bawal and Sangwari, Rewari (Haryana).
+              Four manufacturing units across Bawal and Sangwari, Rewari (Haryana).
             </p>
           </div>
 

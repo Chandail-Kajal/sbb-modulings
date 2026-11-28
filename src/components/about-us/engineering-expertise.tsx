@@ -12,10 +12,10 @@ export function EngineeringExpertise() {
               <p className="mb-2 text-fluid-24 font-normal leading-snug text-[#595959]">
                 About SBB Mouldings
               </p>
-              <h2 className="text-fluid-40 font-extrabold leading-[1.1] tracking-tight lg:leading-none">
-                <span className="block text-[#1f2428]">Two Manufacturing Legacies,</span>
+              <h1 className="text-fluid-40 font-extrabold leading-[1.1] tracking-tight lg:leading-none">
+                <span className="block text-[#1f2428]">Two Manufacturing Legacies,</span>{" "}
                 <span className="block text-[#0052cc]">One Focused Mission</span>
-              </h2>
+              </h1>
             </div>
 
             <div className="mt-6 flex flex-col gap-4 text-fluid-16 leading-snug text-[#6a737d] sm:mt-8 sm:gap-6">

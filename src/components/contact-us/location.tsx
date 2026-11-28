@@ -11,6 +11,7 @@ interface LocationItem {
   addressLines: string[];
   imageSrc: string;
   imageAlt: string;
+  mapQuery: string;
 }
 
 const locations: LocationItem[] = [
@@ -24,8 +25,9 @@ const locations: LocationItem[] = [
       "HSIIDC Growth Centre, Bawal",
       "Rewari, Haryana — 123501",
     ],
-    imageSrc: "/advanced-infrastructure.png",
+    imageSrc: "/advanced-infrastructure.jpg",
     imageAlt: "Head Office Unit 1 Injection Moulding Machinery",
+    mapQuery: "Plot No. 8 & 9, Sector 3, HSIIDC Growth Centre, Bawal, Rewari, Haryana 123501",
   },
   {
     id: 2,
@@ -39,6 +41,7 @@ const locations: LocationItem[] = [
     ],
     imageSrc: "/flexible-production.jpg",
     imageAlt: "Sangwari Unit 2 Manufacturing Facility",
+    mapQuery: "84 KM Stone, Sangwari Jarthal Road, Bawal, Rewari, Haryana 123501",
   },
   {
     id: 3,
@@ -52,7 +55,9 @@ const locations: LocationItem[] = [
     ],
     imageSrc: "/integrated-capabilities.jpg",
     imageAlt: "Bawal Sector-14 Unit 3 Technology",
+    mapQuery: "Plot No. 58, Sector 14, HSIIDC, Bawal, Rewari, Haryana 123501",
   },
+  // TODO(SBB): add UNIT 04 (name, address lines, photo) once the address is confirmed.
 ];
 
 export const CompanyLocations: React.FC = () => {
@@ -64,7 +69,7 @@ export const CompanyLocations: React.FC = () => {
       <div className="section-container pt-8 pb-20">
         {/* Title */}
         <h2 className="text-[34px] sm:text-[40px] xl:text-[44px] font-extrabold text-[#2d2d2d] tracking-tight pb-14">
-          Company location
+          Our Manufacturing Units
         </h2>
 
         {/* 3-Column Large Screen Cards */}
@@ -115,6 +120,15 @@ export const CompanyLocations: React.FC = () => {
                       <p key={idx}>{line}</p>
                     ))}
                   </div>
+                  <a
+                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc.mapQuery)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="mt-3 inline-block text-fluid-16 font-semibold text-[#0b63c6] underline-offset-4 hover:underline"
+                  >
+                    Get directions →
+                  </a>
                 </div>
               </div>
             );

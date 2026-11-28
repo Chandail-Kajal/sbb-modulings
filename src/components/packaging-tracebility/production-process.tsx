@@ -50,8 +50,8 @@ const processTiles = [
     d: "M 648 276 Q 655 268 666 276 L 730 326 Q 737 332 737 342 L 737 435 Q 737 445 727 445 L 560 445 Q 549 445 554 435 Z",
   },
   {
-    id: "traceability-right",
-    name: "Traceability",
+    id: "warehousing",
+    name: "Warehousing",
     textPos: { x: 845, y: 405 },
     d: "M 767 342 Q 767 332 774 326 L 838 276 Q 849 268 856 276 L 950 435 Q 955 445 944 445 L 777 445 Q 767 445 767 435 Z",
   },
@@ -176,7 +176,7 @@ export function ProductionProcess() {
         <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 pb-6 sm:pb-8">
           <div className="max-w-xl text-left">
             <h2 className="text-3xl sm:text-4xl md:text-[44px] font-extrabold text-[#23272e] leading-[1.08] tracking-tight">
-              Built Into the
+              Built Into the{" "}
               <br />
               Production Process
             </h2>

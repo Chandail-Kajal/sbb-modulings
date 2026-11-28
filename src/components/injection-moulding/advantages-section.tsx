@@ -23,9 +23,9 @@ const advantages: Advantage[] = [
       "Moulded parts can move directly into SBB Mouldings' in-house assembly, welding and finishing, followed by quality inspection and traceable packaging, so a program moves from raw material to boxed finished good with fewer handoffs, fewer vendors, and tighter control over lead time and quality.",
   },
   {
-    title: "Injection Moulding Across Three Bawal Units",
+    title: "Injection Moulding Across Our Bawal Units",
     description:
-      "SBB Mouldings runs injection moulding across all three of its Bawal, Rewari units — 2,800 sqm, 3,500 sqm and a 4,000 sqm facility added in December 2024 for new moulding capacity, assembly and finished-goods warehousing — supported by a 25-ton overhead crane for large-tool and large-part handling.",
+      "SBB Mouldings runs injection moulding across its Bawal, Rewari units — including 2,800 sqm and 3,500 sqm facilities and a 4,000 sqm facility added in December 2024 for new moulding capacity, assembly and finished-goods warehousing — supported by a 25-ton overhead crane for large-tool and large-part handling.",
   },
 ];
 
@@ -85,7 +85,7 @@ const AdvantageCard = ({ title, description }: Advantage) => {
       <div className="pointer-events-none absolute inset-0 z-0">
         <Image
           src="/map-bg.jpg"
-          alt="map background"
+          alt=""
           fill
           className="object-cover"
           priority
