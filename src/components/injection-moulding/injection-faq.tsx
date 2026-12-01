@@ -20,7 +20,7 @@ export default function InjectionFaq() {
             Got questions?
           </p>
           <h2 className="text-fluid-40 font-bold leading-none text-neutral-900 md:whitespace-nowrap">
-            Frequently Asked <span className="text-[#0052cc]">Questions</span>
+            Frequently Asked <span className="text-[#E3601B]">Questions</span>
           </h2>
         </div>
 
@@ -36,7 +36,7 @@ export default function InjectionFaq() {
                 key={faq.id}
                 className={`w-full overflow-hidden rounded-2xl border transition-all duration-300 motion-reduce:transition-none ${
                   isOpen
-                    ? "border-[#0052cc] bg-white shadow-[0_8px_20px_rgba(3,70,148,0.12)]"
+                    ? "border-[#E3601B] bg-white shadow-[0_8px_20px_rgba(227,96,27,0.12)]"
                     : "border-[#e2e8f0] bg-gray-50/60 hover:border-slate-300 hover:bg-gray-50"
                 }`}
               >
@@ -47,12 +47,12 @@ export default function InjectionFaq() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpenId(isOpen ? null : faq.id)}
-                    className="flex w-full items-center gap-4 px-5 py-5 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0052cc] sm:px-6"
+                    className="flex w-full items-center gap-4 px-5 py-5 text-left outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E3601B] sm:px-6"
                   >
                     <span
                       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-ce text-sm font-bold transition-colors duration-300 ${
                         isOpen
-                          ? "bg-[#0052cc] text-white"
+                          ? "bg-[#E3601B] text-white"
                           : "bg-slate-100 text-neutral-900"
                       }`}
                     >
@@ -67,7 +67,7 @@ export default function InjectionFaq() {
                       aria-hidden="true"
                       className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition-all duration-300 motion-reduce:transition-none ${
                         isOpen
-                          ? "rotate-180 bg-[#0052cc] text-white"
+                          ? "rotate-180 bg-[#E3601B] text-white"
                           : "bg-[#D5D5D5] text-black"
                       }`}
                     >

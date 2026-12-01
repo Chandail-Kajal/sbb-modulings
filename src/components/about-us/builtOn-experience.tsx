@@ -16,9 +16,9 @@ export function BuiltOnExperience() {
             <div className="relative z-10 section-container text-center">
                 <h2 className="text-fluid-40 font-extrabold text-[#212529] tracking-tight font-neue">
                     <span>Two Manufacturing  </span>
-                    <span className="text-[#0052cc]">Legacies, </span>
+                    <span className="text-[#E3601B]">Legacies, </span>
                     <span>One Focused  </span>
-                    <span className="text-[#0052cc]">Mission</span>
+                    <span className="text-[#E3601B]">Mission</span>
                 </h2>
 
                 <div className="mt-6 sm:mt-8 space-y-4 text-fluid-16 leading-relaxed text-[#928b8b] font-ce">
@@ -36,7 +36,7 @@ export function BuiltOnExperience() {
                     </p>
 
                     <p>
-                        The company&lsquo;s first unit went into operation in Bawal, Rewari shortly after, and has since grown into a four-unit operation — adding a second unit in 2021, a third, 4,000 sqm facility in December 2024 dedicated to new moulding capacity, assembly and finished-goods warehousing, and a fourth unit since.
+                        The company&lsquo;s first unit went into operation in Bawal, Rewari shortly after, and has since grown into a three-unit operation — adding a second unit in 2021 and a third, 4,000 sqm facility in December 2024 dedicated to new moulding capacity, assembly and finished-goods warehousing.
                     </p>
                 </div>
             </div>

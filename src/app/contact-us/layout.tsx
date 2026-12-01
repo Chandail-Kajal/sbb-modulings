@@ -5,7 +5,7 @@ export const metadata = pageMetadata({
   path: "/contact-us",
   title: "Contact Us — Request a Quote",
   description:
-    "Request a quote or plan a vendor audit with SBB Mouldings. Four manufacturing units in Bawal, Rewari, Haryana — send your drawings and volumes to our team.",
+    "Request a quote or plan a vendor audit with SBB Mouldings. Three manufacturing units in Bawal, Rewari, Haryana — send your drawings and volumes to our team.",
 });
 
 export default function Layout({ children }: { children: React.ReactNode }) {

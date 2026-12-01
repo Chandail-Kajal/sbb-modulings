@@ -36,7 +36,7 @@ export default function ClientLayoutWrapper({
         <SplashScreen
           finishLoading={() => setIsLoading(false)}
           stableDuration={1400}
-          tagline={site.tagline}
+          tagline={site.showTaglineWithLogo ? site.tagline : ""}
         />
       )}
       <div

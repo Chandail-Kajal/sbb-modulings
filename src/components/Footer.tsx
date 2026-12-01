@@ -42,7 +42,7 @@ const socialLinks = [
 export const Footer = () => {
   return (
     <footer className="w-full flex flex-col">
-      <div className="w-full bg-linear-to-bl from-primary-light to-primary text-white">
+      <div className="w-full bg-linear-to-bl from-[#2E6A85] to-[#153A4C] text-white">
         {/* Adjusted vertical padding and wide letterbox spacing */}
         <div className="section-container py-14 sm:py-16 lg:py-20 xl:py-24">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-6 xl:gap-8 2xl:gap-12 items-start">
@@ -51,11 +51,12 @@ export const Footer = () => {
             <div className="lg:col-span-4 xl:col-span-4 flex flex-col gap-5 lg:gap-6">
               <div className="flex flex-col items-start gap-2">
                 <Image
-                  src="/shreelogowhite.png"
-                  alt="SBB Mouldings logo"
-                  width={1010}
-                  height={453}
-                  className="h-16 w-auto object-contain object-left sm:h-20 lg:h-24"
+                  src="/sbb-logo-white.svg"
+                  alt="SBB Mouldings — Moulding Your Trust"
+                  width={209}
+                  height={48}
+                  unoptimized
+                  className="h-12 w-auto object-contain object-left sm:h-14 lg:h-16"
                 />
                 {site.showTaglineWithLogo && (
                   <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.22em] text-primary-foreground/90">

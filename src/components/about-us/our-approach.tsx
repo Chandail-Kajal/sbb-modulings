@@ -67,8 +67,8 @@ function HexagonCard({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         className={`w-full overflow-hidden h-full transition-all duration-300 ${isDark
-            ? "drop-shadow-[0_16px_28px_rgba(0,87,183,0.28)]"
-            : "drop-shadow-[0_10px_20px_rgba(184,210,238,0.35)]"
+            ? "drop-shadow-[0_16px_28px_rgba(227,96,27,0.28)]"
+            : "drop-shadow-[0_10px_20px_rgba(196,216,226,0.35)]"
           }`}
       >
         <defs>
@@ -115,7 +115,7 @@ function HexagonCard({
             Z
           "
           fill="url(#hex-bg-image)"
-          stroke={isDark ? "#0057b7" : "#b8d2ee"}
+          stroke={isDark ? "#E3601B" : "#c4d8e2"}
           strokeWidth={10}
           strokeLinejoin="round"
           strokeLinecap="round"
@@ -124,7 +124,7 @@ function HexagonCard({
       </svg>
 
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-10 xl:px-12 select-none pointer-events-none">
-        <h3 className="font-bold leading-snug tracking-tight text-fluid-24 text-[#0057B8] max-w-50 drop-shadow-md">
+        <h3 className="font-bold leading-snug tracking-tight text-fluid-24 text-[#E3601B] max-w-50 drop-shadow-md">
           {title}
         </h3>
         <p className="mt-2 text-fluid-16 text-[#4D4D4D] leading-relaxed max-w-52.5 drop-shadow-sm">

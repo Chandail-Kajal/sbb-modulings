@@ -62,7 +62,7 @@ export default function CareersPage() {
         <div className="section-container flex flex-col items-center text-center font-neue">
           <p className="text-fluid-29 font-light text-neutral-500 tracking-tight mb-2">Careers</p>
           <h1 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-tight max-w-5xl">
-            Build Your Career in <span className="text-[#0052cc]">Manufacturing</span>
+            Build Your Career in <span className="text-[#E3601B]">Manufacturing</span>
           </h1>
           <p className="mt-6 max-w-3xl text-fluid-18 text-neutral-600 leading-relaxed font-ce">
             SBB Mouldings is growing — {site.stats.units} manufacturing units, a {site.stats.mouldingMachines}+
@@ -77,8 +77,8 @@ export default function CareersPage() {
           <h2 className="text-fluid-40 font-bold text-neutral-900 leading-none mb-10">Why Work at SBB Mouldings?</h2>
           <ul className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {reasons.map(({ icon: Icon, title, text }) => (
-              <li key={title} className="flex flex-col gap-4 rounded-3xl border border-[#dcebfd] bg-[#f1f7ff] p-7">
-                <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#dfeeff] text-[#0e58b2]">
+              <li key={title} className="flex flex-col gap-4 rounded-3xl border border-[#d9e6ec] bg-[#f3f7f9] p-7">
+                <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#dce8ee] text-[#E3601B]">
                   <Icon className="h-7 w-7" />
                 </span>
                 <h3 className="text-fluid-24 font-bold text-neutral-900">{title}</h3>
@@ -111,7 +111,7 @@ export default function CareersPage() {
                 suitable role opens.
               </p>
             )}
-            <div className="rounded-2xl bg-[#f1f7ff] p-6">
+            <div className="rounded-2xl bg-[#f3f7f9] p-6">
               <h3 className="text-fluid-18 font-semibold text-neutral-900">Frequently asked</h3>
               <dl className="mt-3 space-y-4">
                 {careersFaqs.map((f) => (

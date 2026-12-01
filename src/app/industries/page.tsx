@@ -31,7 +31,7 @@ export default function Industries() {
           </div>
 
           <div className="mt-8">
-            <Link href="/contact-us?enquiry=quote" className="px-6 py-3 rounded-xl bg-[#0052cc] text-white text-fluid-16 font-medium hover:bg-[#0041a3] transition-colors inline-block text-center">
+            <Link href="/contact-us?enquiry=quote" className="px-6 py-3 rounded-xl bg-button text-white text-fluid-16 font-medium hover:bg-button-hover transition-colors inline-block text-center">
 Request a Quote
 </Link>
           </div>
@@ -47,7 +47,7 @@ Request a Quote
           <div
             className="relative w-full rounded-4xl overflow-hidden p-8 sm:px-12 sm:py-10 lg:px-20 lg:py-20 flex flex-col md:flex-row justify-between items-center gap-8"
             style={{
-              backgroundImage: "linear-gradient(135deg, #4b92e7 0%, #1562b8 100%)",
+              backgroundImage: "linear-gradient(135deg, #F28A3A 0%, #E3601B 100%)",
               boxShadow: "4px 4px 8px 0px rgba(0, 0, 0, 0.25)",
             }}
           >
@@ -70,7 +70,7 @@ Request a Quote
                 </p>
               </div>
               <div className="flex sm:flex-row flex-col gap-4">
-                <Link href="/contact-us?enquiry=industry" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+                <Link href="/contact-us?enquiry=industry" className="bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Talk to us
 </Link>
               </div>

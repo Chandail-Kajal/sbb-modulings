@@ -19,13 +19,13 @@ import { useEnquirySubmit } from "@/lib/useEnquirySubmit";
 import { site } from "@/lib/site";
 
 const inputBase =
-  "w-full h-14 rounded-xl bg-[#E8E8E8] border border-neutral-300/60 pl-12 pr-4 text-neutral-800 outline-none transition focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100";
+  "w-full h-14 rounded-xl bg-[#E8E8E8] border border-neutral-300/60 pl-12 pr-4 text-neutral-800 outline-none transition focus:border-primary-light focus:bg-white focus:ring-2 focus:ring-slate-200";
 
 const labelBase =
   "block text-xl font-semibold text-neutral-700 font-neue tracking-wider";
 
 const iconBase =
-  "pointer-events-none absolute left-4 text-neutral-500 transition-colors peer-focus:text-blue-500";
+  "pointer-events-none absolute left-4 text-neutral-500 transition-colors peer-focus:text-primary-light";
 
 export default function ContactUsSection() {
   const { state, error, submit, reset } = useEnquirySubmit("contact");
@@ -53,7 +53,7 @@ export default function ContactUsSection() {
           <div className="flex flex-col items-start lg:items-end text-left lg:text-right space-y-3.5 max-w-[720px] pb-1">
             <h2 className="text-[32px] sm:text-[36px] lg:text-[38px] font-normal tracking-[-0.02em] leading-snug text-[#374151]">
               Get in touch with{" "}
-              <span className="font-bold text-[#0B57D0]">SBB Mouldings</span>
+              <span className="font-bold text-[#E3601B]">SBB Mouldings</span>
             </h2>
 
             <p className="text-[17px] sm:text-[18px] lg:text-[19px] leading-[1.4] font-normal text-[#595959] tracking-tight">
@@ -199,11 +199,11 @@ export default function ContactUsSection() {
                     maxLength={5000}
                     rows={6}
                     placeholder="Part details, material, expected volumes, timelines…"
-                    className="peer w-full rounded-xl bg-[#E8E8E8] border border-neutral-300/60 py-4 pl-12 pr-4 text-neutral-800 outline-none resize-none transition focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100"
+                    className="peer w-full rounded-xl bg-[#E8E8E8] border border-neutral-300/60 py-4 pl-12 pr-4 text-neutral-800 outline-none resize-none transition focus:border-primary-light focus:bg-white focus:ring-2 focus:ring-slate-200"
                   />
                   <MessageSquare
                     size={20}
-                    className="pointer-events-none absolute left-4 top-4 text-neutral-500 transition-colors peer-focus:text-blue-500"
+                    className="pointer-events-none absolute left-4 top-4 text-neutral-500 transition-colors peer-focus:text-primary-light"
                   />
                 </div>
               </div>
@@ -216,7 +216,7 @@ export default function ContactUsSection() {
                 </label>
                 <label
                   htmlFor="attachment"
-                  className="flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed border-neutral-300 bg-white px-4 py-4 text-neutral-600 transition hover:border-blue-500"
+                  className="flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed border-neutral-300 bg-white px-4 py-4 text-neutral-600 transition hover:border-primary-light"
                 >
                   <Paperclip size={20} className="shrink-0 text-neutral-500" />
                   <span className="truncate">
@@ -258,7 +258,7 @@ export default function ContactUsSection() {
               <button
                 type="submit"
                 disabled={state === "sending"}
-                className="disabled:opacity-60 disabled:cursor-wait w-full py-3.5 rounded-xl bg-gradient-to-r from-[#3B82F6] to-[#1560BD] hover:from-[#2563EB] hover:to-[#104899] text-white font-semibold text-base shadow-md transition-all active:scale-[0.99] flex items-center justify-center gap-2.5"
+                className="disabled:opacity-60 disabled:cursor-wait w-full py-3.5 rounded-xl bg-button hover:bg-button-hover text-white font-semibold text-base shadow-md transition-all active:scale-[0.99] flex items-center justify-center gap-2.5"
               >
                 <Send size={20} />
                 <span className="tracking-wide">
@@ -268,13 +268,13 @@ export default function ContactUsSection() {
 
               <p className="text-sm text-neutral-500">
                 Prefer email? Write to{" "}
-                <a href={`mailto:${site.email}`} className="font-medium text-[#0B57D0] underline">
+                <a href={`mailto:${site.email}`} className="font-medium text-[#E3601B] underline">
                   {site.email}
                 </a>
                 {site.phone && (
                   <>
                     {" "}or call{" "}
-                    <a href={`tel:${site.phone}`} className="font-medium text-[#0B57D0] underline">
+                    <a href={`tel:${site.phone}`} className="font-medium text-[#E3601B] underline">
                       {site.phoneDisplay || site.phone}
                     </a>
                   </>

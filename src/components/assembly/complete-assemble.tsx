@@ -20,7 +20,7 @@ export function CompleteAssemble(): React.JSX.Element {
         </div>
 
         {/* Right Side: Blue Information Card */}
-        <div className="w-full lg:w-[58%] rounded-3xl bg-[#0057B8] p-8 sm:p-10 lg:p-12 text-white flex flex-col justify-between shadow-md">
+        <div className="w-full lg:w-[58%] rounded-3xl bg-[#E3601B] p-8 sm:p-10 lg:p-12 text-white flex flex-col justify-between shadow-md">
           <div>
             {/* Sub-header */}
             <p className="text-fluid-24  font-neue text-white/80 tracking-wide mb-1">

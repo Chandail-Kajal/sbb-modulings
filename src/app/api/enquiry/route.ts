@@ -174,7 +174,7 @@ export async function POST(req: Request) {
   const html = `<table cellpadding="6" style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px">${rows
     .map(
       ([k, v]) =>
-        `<tr><td style="border:1px solid #ddd;background:#f5f7fb;font-weight:bold;vertical-align:top">${escapeHtml(
+        `<tr><td style="border:1px solid #ddd;background:#f5f7f8;font-weight:bold;vertical-align:top">${escapeHtml(
           k,
         )}</td><td style="border:1px solid #ddd;white-space:pre-wrap">${escapeHtml(v)}</td></tr>`,
     )

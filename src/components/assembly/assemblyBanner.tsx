@@ -7,7 +7,7 @@ export const AssemblyBanner = () => {
         <div
           className="relative w-full rounded-4xl overflow-hidden p-8 sm:px-12 sm:py-6 lg:px-18 lg:py-14 flex flex-col md:flex-row justify-between items-center gap-8"
           style={{
-            backgroundImage: "linear-gradient(135deg, #4b92e7 0%, #1562b8 100%)",
+            backgroundImage: "linear-gradient(135deg, #F28A3A 0%, #E3601B 100%)",
             boxShadow: "4px 4px 8px 0px rgba(0, 0, 0, 0.25)",
           }}
         >
@@ -32,10 +32,10 @@ export const AssemblyBanner = () => {
              With injection moulding, dedicated assembly infrastructure, experienced teams, and integrated packaging capabilities, SBB Mouldings provides a complete manufacturing solution for demanding automotive and HVAC applications.
             </p>
             <div className="pt-2 flex sm:flex-row flex-col gap-4">
-              <Link href="/contact-us?enquiry=quote" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+              <Link href="/contact-us?enquiry=quote" className="bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Request a Quote
 </Link>
-              <Link href="/contact-us" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+              <Link href="/contact-us" className="bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Contact Our Team
 </Link>
             </div>

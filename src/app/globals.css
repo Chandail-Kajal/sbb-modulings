@@ -5,9 +5,13 @@
   --background: #ffffff;
   --foreground: #171717;
 
-  --primary: #0057b8;
+  --primary: #E3601B;
   --primary-foreground: #ffffff;
-  --primary-light: #569ff2;
+  --primary-light: #F28A3A;
+
+  /* Buttons: deeper orange so white button text is easy to read (4.6:1) */
+  --button: #C94E0E;
+  --button-hover: #A8400B;
 
   --text-secondary: #4d4d4d;
   --text-primary: #3b3b3b;
@@ -26,6 +30,8 @@
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-light: var(--primary-light);
+  --color-button: var(--button);
+  --color-button-hover: var(--button-hover);
 
   --color-secondary: var(--background);
 

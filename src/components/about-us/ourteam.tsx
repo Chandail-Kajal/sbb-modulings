@@ -56,7 +56,7 @@ export function OurTeam() {
             <span className="text-fluid-24 text-slate-500">Leadership</span>
             <h2 className="mt-1 font-extrabold tracking-tight text-[#1E2229] text-fluid-40 leading-none">
               Experience Behind Every <br />
-              <span className="text-[#0E58BD]">Production Decision</span>
+              <span className="text-[#E3601B]">Production Decision</span>
             </h2>
           </div>
           <p className="max-w-[320px] sm:text-right text-fluid-16 text-slate-500">
@@ -72,7 +72,7 @@ export function OurTeam() {
               key={person.name}
               className="group flex flex-col overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-[0_16px_36px_rgba(15,23,42,0.08)]"
             >
-              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#eef4fc]">
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#eef4f7]">
                 {person.largeImage ? (
                   <Image
                     src={person.largeImage}
@@ -85,7 +85,7 @@ export function OurTeam() {
                   // No photo yet: show initials instead of someone else's picture
                   <span
                     aria-hidden="true"
-                    className="absolute inset-0 flex items-center justify-center text-[clamp(64px,10vw,120px)] font-extrabold tracking-tight text-[#0E58BD]/25"
+                    className="absolute inset-0 flex items-center justify-center text-[clamp(64px,10vw,120px)] font-extrabold tracking-tight text-[#E3601B]/25"
                   >
                     {person.name
                       .replace(/^(Mr|Mrs|Ms|Dr)\.?\s+/i, "")
@@ -99,7 +99,7 @@ export function OurTeam() {
                 <div className="flex items-start justify-between gap-4">
                   <div>
                     <h3 className="text-fluid-24 font-bold text-slate-900">{person.name}</h3>
-                    <p className="text-fluid-16 font-semibold text-[#0E58BD]">{person.role}</p>
+                    <p className="text-fluid-16 font-semibold text-[#E3601B]">{person.role}</p>
                   </div>
                   {person.linkedin && (
                     <a
@@ -107,7 +107,7 @@ export function OurTeam() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={`${person.name} on LinkedIn`}
-                      className="text-slate-700 transition hover:text-[#0E58BD]"
+                      className="text-slate-700 transition hover:text-[#E3601B]"
                     >
                       <FaLinkedin className="h-5 w-5" />
                     </a>

@@ -18,7 +18,7 @@ export default function PackagingTraceability() {
                     {/* Main Headline */}
                     <h1 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-tight">
                         From Production to Delivery, {' '}
-                        <span className="text-[#0052cc]">Every Unit Accounted For.</span>
+                        <span className="text-[#E3601B]">Every Unit Accounted For.</span>
                     </h1>
 
                     {/* Description Paragraphs */}

@@ -87,7 +87,7 @@ export function Requirements() {
                                     >
                                         <h3
                                             className={`text-fluid-24 leading-none font-normal tracking-tight font-neue transition-colors duration-200 ${isOpen
-                                                    ? "text-[#1d70b8]"
+                                                    ? "text-[#E3601B]"
                                                     : "text-neutral-700 group-hover:text-neutral-900"
                                                 }`}
                                         >

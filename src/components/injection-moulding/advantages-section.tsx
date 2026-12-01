@@ -97,7 +97,7 @@ const AdvantageCard = ({ title, description }: Advantage) => {
       <div
         className="pointer-events-none absolute inset-0 z-10 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{
-          backgroundImage: "linear-gradient(to right, #569FF2, #0057B8)",
+          backgroundImage: "linear-gradient(to right, #F28A3A, #E3601B)",
         }}
       />
 

@@ -53,7 +53,7 @@ export default function Production() {
               </p>
               <h2 className="text-fluid-40 font-bold text-neutral-900 leading-none">
                 Technical Excellence <br />
-                <span className="text-[#0052cc]">in Production</span>
+                <span className="text-[#E3601B]">in Production</span>
               </h2>
             </div>
             <div className="sm:max-w-[42%] w-full font-ce text-fluid-16 text-neutral-600 sm:text-right leading-relaxed space-y-4">
@@ -156,8 +156,8 @@ function CapabilitiesCarousel({ capabilities }: CapabilitiesCarouselProps) {
                     <div
                       className={`w-full xl:h-56 lg:h-48 sm:h-44 h-36 relative rounded-full p-1 border-[3px] transition-all duration-500 ease-out ${
                         isSelected
-                          ? "border-[#0052cc] scale-100 shadow-lg shadow-blue-500/20"
-                          : "border-transparent scale-90 opacity-60 group-hover:opacity-100 group-hover:scale-95 group-hover:border-[#0052cc]/40"
+                          ? "border-[#E3601B] scale-100 shadow-lg shadow-primary-light/20"
+                          : "border-transparent scale-90 opacity-60 group-hover:opacity-100 group-hover:scale-95 group-hover:border-[#E3601B]/40"
                       }`}
                     >
                       <div

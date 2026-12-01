@@ -57,7 +57,6 @@ const locations: LocationItem[] = [
     imageAlt: "Bawal Sector-14 Unit 3 Technology",
     mapQuery: "Plot No. 58, Sector 14, HSIIDC, Bawal, Rewari, Haryana 123501",
   },
-  // TODO(SBB): add UNIT 04 (name, address lines, photo) once the address is confirmed.
 ];
 
 export const CompanyLocations: React.FC = () => {
@@ -85,7 +84,7 @@ export const CompanyLocations: React.FC = () => {
               >
                 {/* Capsule Image Card */}
                 <div
-                  className="relative w-full aspect-[2.15/1] rounded-full overflow-hidden transition-all duration-300 ring-[3px] ring-transparent hover:ring-[#0057B8]"
+                  className="relative w-full aspect-[2.15/1] rounded-full overflow-hidden transition-all duration-300 ring-[3px] ring-transparent hover:ring-[#E3601B]"
                 >
                   <Image
                     src={loc.imageSrc}
@@ -111,7 +110,7 @@ export const CompanyLocations: React.FC = () => {
                   {/* Address */}
                   <div className="mt-2 space-y-0.5 text-sub text-[#696666]  leading-[1.45] tracking-tight font-ce">
                     {/* Blue highlighted location line */}
-                    <p className="text-fluid-24 text-[#0b63c6] pb-1">
+                    <p className="text-fluid-24 text-[#E3601B] pb-1">
                       {loc.addressLines[0]}
                     </p>
 
@@ -125,7 +124,7 @@ export const CompanyLocations: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="mt-3 inline-block text-fluid-16 font-semibold text-[#0b63c6] underline-offset-4 hover:underline"
+                    className="mt-3 inline-block text-fluid-16 font-semibold text-[#E3601B] underline-offset-4 hover:underline"
                   >
                     Get directions →
                   </a>

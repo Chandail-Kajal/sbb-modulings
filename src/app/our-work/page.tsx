@@ -140,7 +140,7 @@ export default function OurWork() {
             className="relative w-full rounded-4xl overflow-hidden p-8 sm:py-20 sm:px-12 lg:py-28 lg:px-24 flex flex-col md:flex-row justify-between items-center gap-8"
             style={{
               backgroundImage:
-                "linear-gradient(135deg, #4b92e7 0%, #1562b8 100%)",
+                "linear-gradient(135deg, #F28A3A 0%, #E3601B 100%)",
               boxShadow: "4px 4px 8px 0px rgba(0, 0, 0, 0.25)",
             }}
           >
@@ -160,10 +160,10 @@ export default function OurWork() {
                 our volumes up to 1400 units/day.
               </p>
               <div className="pt-2 flex sm:flex-row flex-col gap-4">
-                <Link href="/contact-us?enquiry=catalogue" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+                <Link href="/contact-us?enquiry=catalogue" className="bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Request a Product Catalogue
 </Link>
-                <Link href="/contact-us?enquiry=component" className="bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+                <Link href="/contact-us?enquiry=component" className="bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Discuss Your Component
 </Link>
               </div>

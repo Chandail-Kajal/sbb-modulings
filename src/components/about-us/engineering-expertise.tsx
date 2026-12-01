@@ -14,7 +14,7 @@ export function EngineeringExpertise() {
               </p>
               <h1 className="text-fluid-40 font-extrabold leading-[1.1] tracking-tight lg:leading-none">
                 <span className="block text-[#1f2428]">Two Manufacturing Legacies,</span>{" "}
-                <span className="block text-[#0052cc]">One Focused Mission</span>
+                <span className="block text-[#E3601B]">One Focused Mission</span>
               </h1>
             </div>
 

@@ -6,7 +6,7 @@ import { ATTACHMENT } from "@/lib/enquiry";
 import { useEnquirySubmit } from "@/lib/useEnquirySubmit";
 
 const input =
-  "w-full h-14 rounded-xl bg-[#E8E8E8] border border-neutral-300/60 px-4 text-neutral-800 outline-none transition focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100";
+  "w-full h-14 rounded-xl bg-[#E8E8E8] border border-neutral-300/60 px-4 text-neutral-800 outline-none transition focus:border-primary-light focus:bg-white focus:ring-2 focus:ring-slate-200";
 const label = "block text-lg font-semibold text-neutral-700 font-neue";
 
 export const ROLE_AREAS = [
@@ -102,7 +102,7 @@ export default function CareersForm() {
           name="message"
           rows={4}
           maxLength={3000}
-          className="w-full resize-none rounded-xl border border-neutral-300/60 bg-[#E8E8E8] p-4 text-neutral-800 outline-none transition focus:border-blue-500 focus:bg-white focus:ring-2 focus:ring-blue-100"
+          className="w-full resize-none rounded-xl border border-neutral-300/60 bg-[#E8E8E8] p-4 text-neutral-800 outline-none transition focus:border-primary-light focus:bg-white focus:ring-2 focus:ring-slate-200"
         />
       </div>
 
@@ -112,7 +112,7 @@ export default function CareersForm() {
         </span>
         <label
           htmlFor="c-cv"
-          className="flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed border-neutral-300 bg-white px-4 py-4 text-neutral-600 transition hover:border-blue-500"
+          className="flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed border-neutral-300 bg-white px-4 py-4 text-neutral-600 transition hover:border-primary-light"
         >
           <Paperclip size={20} className="shrink-0 text-neutral-500" />
           <span className="truncate">{fileName || "PDF or Word document — up to 10 MB"}</span>
@@ -152,7 +152,7 @@ export default function CareersForm() {
       <button
         type="submit"
         disabled={state === "sending"}
-        className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-[#3B82F6] to-[#1560BD] py-3.5 text-base font-semibold text-white shadow-md transition-all hover:from-[#2563EB] hover:to-[#104899] active:scale-[0.99] disabled:cursor-wait disabled:opacity-60"
+        className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-button py-3.5 text-base font-semibold text-white shadow-md transition-all hover:bg-button-hover active:scale-[0.99] disabled:cursor-wait disabled:opacity-60"
       >
         <Send size={20} />
         <span>{state === "sending" ? "Sending…" : "Submit Application"}</span>

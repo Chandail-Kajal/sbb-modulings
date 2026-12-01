@@ -24,9 +24,9 @@ export function Support() {
               Quality & Traceability
             </p>
             <h2 className="text-fluid-40 font-bold leading-none  text-neutral-900">
-              <span className="text-[#0052cc]">Supporting Customer </span>{" "}
+              <span className="text-[#E3601B]">Supporting Customer </span>{" "}
               <br />
-              <span className="text-[#0052cc]">Requirements</span>
+              <span className="text-[#E3601B]">Requirements</span>
             </h2>
           </div>
 

@@ -17,7 +17,7 @@ export function IntegratedProduction() {
             </p>
             <h2 className="text-fluid-40 font-bold tracking-tight text-neutral-900 leading-none">
               Integrated Production <br />
-              Beyond <span className="text-[#0052cc]">Injection Moulding</span>
+              Beyond <span className="text-[#E3601B]">Injection Moulding</span>
             </h2>
           </div>
 

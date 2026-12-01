@@ -149,7 +149,7 @@ export default function HomePage() {
                 assembly solutions for the automotive, HVAC, white goods and
                 industrial sectors — from a {stats.mouldingMachines}+ machine fleet of
                 up to {stats.maxTonnage.toLocaleString("en-IN")} tons and{" "}
-                {stats.assemblyLines} assembly lines across four manufacturing
+                {stats.assemblyLines} assembly lines across three manufacturing
                 units in Bawal, Haryana.
               </p>
             </div>
@@ -164,7 +164,7 @@ export default function HomePage() {
               between SB Felts (India) Pvt Ltd and Panipat Texo Fabs Pvt Ltd,
               bringing together decades of automotive component and industrial
               manufacturing experience under one roof. What began as a single
-              injection moulding unit has grown into a four-unit operation
+              injection moulding unit has grown into a three-unit operation
               combining high-tonnage moulding, dedicated assembly lines and
               finished-goods warehousing — built to support demanding,
               high-volume OEM production programs from prototype to mass

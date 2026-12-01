@@ -99,7 +99,7 @@ export default function ManufacturingHero({
             Manufacturing
           </span>{" "}
 
-          <span className="bg-linear-to-r from-[#1d63c6] via-[#2573e0] to-[#5190e8] bg-clip-text text-transparent drop-shadow-sm">
+          <span className="bg-linear-to-r from-[#E3601B] via-[#EA7428] to-[#F28A3A] bg-clip-text text-transparent drop-shadow-sm">
             Capabilities
           </span>
         </motion.h1>
@@ -112,7 +112,7 @@ export default function ManufacturingHero({
           className="max-w-6xl mx-auto space-y-4 text-center xl:mt-20"
         >
           <h2 className="text-fluid-32 font-normal text-neutral-600">
-            <span className="font-semibold text-[#1e61be]">
+            <span className="font-semibold text-[#E3601B]">
              Integrated Manufacturing,
             </span>{" "}
             Built to Scale

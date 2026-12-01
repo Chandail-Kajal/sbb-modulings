@@ -17,7 +17,7 @@ export const faqs: readonly FaqData[] = [
   {
     id: "location",
     question: "Where are SBB Mouldings' facilities located?",
-    answer: "Four manufacturing units, all in Bawal, District Rewari, Haryana.",
+    answer: "Three manufacturing units, all in Bawal, District Rewari, Haryana.",
   },
   {
     id: "certification",

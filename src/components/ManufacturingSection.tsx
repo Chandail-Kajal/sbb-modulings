@@ -28,7 +28,7 @@ export const ManufacturingCarousel = () => {
       image: "card_3.jpg",
       title: "Manufacturing Capabilities",
       description:
-        "Four manufacturing units in Bawal, Rewari, including a 25-ton overhead crane and dedicated finished-goods warehousing",
+        "Three manufacturing units in Bawal, Rewari, including a 25-ton overhead crane and dedicated finished-goods warehousing",
       link: "/manufacturing-capabilities",
     },
     {

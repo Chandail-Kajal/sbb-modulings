@@ -15,12 +15,12 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.sbbmoulding.com").replace(/\/$/, ""),
   foundingDate: "2018-10",
   /**
-   * Brand slogan (approved by SBB, Nov 2026). Shown as text next to the logo
-   * until the designed logo + slogan lock-up arrives — then swap the logo files
-   * and set `showTaglineWithLogo` to false.
+   * Brand slogan (approved by SBB, Nov 2026). The designed logo files
+   * (`public/sbb-logo.svg`, `public/sbb-logo-white.svg`) already include it,
+   * so it is not repeated as text next to the logo.
    */
   tagline: "Moulding Your Trust",
-  showTaglineWithLogo: true,
+  showTaglineWithLogo: false,
   description:
     "SBB Mouldings is an IATF 16949 and ISO 9001 certified injection moulding and assembly manufacturer in Bawal, Rewari, Haryana, serving automotive, air-conditioning, white goods and industrial OEMs.",
   email: "info@sbbmoulding.com",
@@ -42,15 +42,15 @@ export const site = {
     established: "2018",
     professionals: 45,
     maxTonnage: 2800,
-    units: 4,
+    units: 3,
     mouldingMachines: 20,
     assemblyLines: 5,
     clients: 20,
   },
 
   /**
-   * Manufacturing units. A unit with an empty `street` is counted but not
-   * listed (used for Unit 4 until SBB confirms its address).
+   * Manufacturing units (SBB has three units). A unit with an empty `street`
+   * is counted but not listed.
    */
   units: [
     {
@@ -78,17 +78,6 @@ export const site = {
       name: "Unit 3 — Bawal Sector-14",
       shortName: "Bawal Sector-14",
       street: "Plot No. 58, Sector 14, HSIIDC",
-      locality: "Bawal",
-      region: "Haryana",
-      district: "Rewari",
-      postalCode: "123501",
-    },
-    {
-      // TODO(SBB): address, area, year opened and function of the 4th unit.
-      id: "unit-4",
-      name: "Unit 4",
-      shortName: "Unit 4",
-      street: "",
       locality: "Bawal",
       region: "Haryana",
       district: "Rewari",

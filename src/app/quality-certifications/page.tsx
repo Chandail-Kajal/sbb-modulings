@@ -34,7 +34,7 @@ export default function QualityCertifications() {
 
           {/* CTA Button */}
           <div className="mt-6 sm:mt-8">
-            <Link href="/contact-us?enquiry=quote" className="px-6 py-3 rounded-lg bg-[#0052cc] text-white text-sm sm:text-base font-medium hover:bg-[#0041a3] transition-colors shadow-sm cursor-pointer inline-block text-center">
+            <Link href="/contact-us?enquiry=quote" className="px-6 py-3 rounded-lg bg-button text-white text-sm sm:text-base font-medium hover:bg-button-hover transition-colors shadow-sm cursor-pointer inline-block text-center">
 Request a Quote
 </Link>
           </div>
@@ -47,7 +47,7 @@ Request a Quote
       <Section>
         <div className="flex flex-col items-center text-center font-neue section-container max-w-4xl mx-auto pb-0">
           <h2 className="text-fluid-47 font-bold tracking-tight text-neutral-900 leading-tight">
-            Why it <span className="text-[#0052cc]">matters to you</span>
+            Why it <span className="text-[#E3601B]">matters to you</span>
           </h2>
           <div className="mt-4 sm:mt-6 w-full space-y-4 text-fluid-18 text-neutral-600 font-normal leading-relaxed font-ce max-w-3xl">
             <p>

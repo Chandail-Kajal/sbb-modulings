@@ -116,7 +116,7 @@ export function ClientsSection() {
                         <div className="sm:max-w-lg w-full">
                             <p className="text-fluid-18 font-light text-neutral-500 mb-2">Our Clients</p>
                             <h2 className="text-fluid-40 font-bold text-neutral-900 leading-none">
-                                Trusted by Industry <span className="text-[#0052cc]">Leaders</span>
+                                Trusted by Industry <span className="text-[#E3601B]">Leaders</span>
                             </h2>
                         </div>
                         <div className="sm:max-w-[42%] w-full font-ce text-fluid-16 text-neutral-600 sm:text-right leading-relaxed">
@@ -142,9 +142,9 @@ export function ClientsSection() {
                     {items.map(({ icon: Icon, text }) => (
                         <li
                             key={text}
-                            className="group flex min-h-65 flex-col gap-6 rounded-4xl border border-[#dcebfd] bg-[#f1f7ff] p-6 text-neutral-800 transition-colors duration-200 hover:border-[#0e58b2] hover:bg-[#0e58b2] hover:text-white lg:min-h-[300px] lg:gap-9 lg:p-9"
+                            className="group flex min-h-65 flex-col gap-6 rounded-4xl border border-[#d9e6ec] bg-[#f3f7f9] p-6 text-neutral-800 transition-colors duration-200 hover:border-[#E3601B] hover:bg-[#E3601B] hover:text-white lg:min-h-[300px] lg:gap-9 lg:p-9"
                         >
-                            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-[20px] bg-[#dfeeff] text-[#64b0fa] transition-colors duration-200 [--cut:#dfeeff] group-hover:bg-[#f0f6ff] group-hover:text-[#0e58b2] group-hover:[--cut:#f0f6ff] lg:h-[90px] lg:w-[90px]">
+                            <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-[20px] bg-[#dce8ee] text-[#F7B783] transition-colors duration-200 [--cut:#dce8ee] group-hover:bg-[#eef4f7] group-hover:text-[#E3601B] group-hover:[--cut:#eef4f7] lg:h-[90px] lg:w-[90px]">
                                 <Icon className="h-[58%] w-[58%]" />
                             </span>
                             <p className="text-fluid-16 font-semibold leading-snug">{text}</p>

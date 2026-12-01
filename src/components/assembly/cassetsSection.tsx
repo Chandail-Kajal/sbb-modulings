@@ -122,7 +122,7 @@ function StepFlow({ steps }: { steps: string[] }) {
             <span
               className={`relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border text-sm font-bold transition-all duration-300 motion-reduce:transition-none ${
                 on
-                  ? "scale-110 border-white bg-white text-[#0052cc]"
+                  ? "scale-110 border-white bg-white text-button"
                   : "border-white/40 bg-white/10 text-white"
               }`}
             >
@@ -180,7 +180,7 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
               </p>
               <h2 className="text-fluid-40 font-bold tracking-tight text-neutral-900 leading-tight">
                 Specialized Cassette <br />
-                <span className="text-[#0052cc]">AC Assembly</span>
+                <span className="text-[#E3601B]">AC Assembly</span>
               </h2>
             </div>
 
@@ -217,23 +217,23 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
                     tabIndex={isActive ? 0 : -1}
                     onClick={() => select(i)}
                     onMouseEnter={() => setActive(i)}
-                    className={`group relative flex w-full items-center gap-4 overflow-hidden rounded-2xl border px-5 py-5 text-left font-ce outline-none transition-all duration-300 motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0052cc] ${
+                    className={`group relative flex w-full items-center gap-4 overflow-hidden rounded-2xl border px-5 py-5 text-left font-ce outline-none transition-all duration-300 motion-reduce:transition-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E3601B] ${
                       isActive
-                        ? "border-[#0052cc] bg-white shadow-[0_8px_20px_rgba(3,70,148,0.18)] lg:translate-x-2"
+                        ? "border-[#E3601B] bg-white shadow-[0_8px_20px_rgba(227,96,27,0.18)] lg:translate-x-2"
                         : "border-[#e2e8f0] bg-white shadow-[0_3px_10px_rgba(0,0,0,0.06)] hover:border-slate-300"
                     }`}
                   >
                     {/* accent bar */}
                     <span
                       aria-hidden="true"
-                      className={`absolute left-0 top-0 h-full w-1 origin-top bg-[#0052cc] transition-transform duration-300 motion-reduce:transition-none ${
+                      className={`absolute left-0 top-0 h-full w-1 origin-top bg-[#E3601B] transition-transform duration-300 motion-reduce:transition-none ${
                         isActive ? "scale-y-100" : "scale-y-0"
                       }`}
                     />
 
                     <span
                       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-bold transition-colors duration-300 ${
-                        isActive ? "bg-[#0052cc] text-white" : "bg-slate-100 text-[#1e293b]"
+                        isActive ? "bg-[#E3601B] text-white" : "bg-slate-100 text-[#1e293b]"
                       }`}
                     >
                       {String(i + 1).padStart(2, "0")}
@@ -247,7 +247,7 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
                       <span className="flex shrink-0 flex-col items-end leading-none">
                         <span
                           className={`text-fluid-24 font-bold tabular-nums transition-colors duration-300 ${
-                            isActive ? "text-[#0052cc]" : "text-[#1e293b]"
+                            isActive ? "text-[#E3601B]" : "text-[#1e293b]"
                           }`}
                         >
                           {item.peak}
@@ -257,7 +257,7 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
                     ) : (
                       <span
                         className={`shrink-0 rounded-full px-3 py-1 text-xs font-semibold transition-colors duration-300 ${
-                          isActive ? "bg-[#0052cc] text-white" : "bg-slate-100 text-[#1e293b]"
+                          isActive ? "bg-[#E3601B] text-white" : "bg-slate-100 text-[#1e293b]"
                         }`}
                       >
                         Full line
@@ -274,9 +274,9 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
               role="tabpanel"
               aria-labelledby={`line-tab-${current.id}`}
               aria-live="polite"
-              className="relative overflow-hidden rounded-3xl p-6 font-ce text-white shadow-[0_8px_20px_rgba(3,70,148,0.35)] sm:p-8 lg:col-span-7"
+              className="relative overflow-hidden rounded-3xl p-6 font-ce text-white shadow-[0_8px_20px_rgba(227,96,27,0.35)] sm:p-8 lg:col-span-7"
               style={{
-                background: "radial-gradient(ellipse at top, #2b77c9 0%, #1555a3 55%, #083c7b 100%)",
+                background: "radial-gradient(ellipse at top, #F28A3A 0%, #E3601B 55%, #B8470C 100%)",
               }}
             >
               {/* top gloss */}
@@ -317,7 +317,7 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
                             {line.brands.map((b) => (
                               <li
                                 key={b}
-                                className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-semibold transition-colors duration-300 hover:bg-white hover:text-[#0052cc]"
+                                className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-semibold transition-colors duration-300 hover:bg-white hover:text-[#E3601B]"
                               >
                                 {b}
                               </li>
@@ -364,8 +364,8 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
           <div className="flex flex-col gap-4 rounded-2xl border border-[#e2e8f0] bg-slate-50/70 p-5 sm:p-6 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
             <div className="flex items-center gap-3 lg:max-w-md">
               <span className="relative flex h-3 w-3 shrink-0" aria-hidden="true">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#0052cc] opacity-40 motion-reduce:animate-none" />
-                <span className="relative inline-flex h-3 w-3 rounded-full bg-[#0052cc]" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#E3601B] opacity-40 motion-reduce:animate-none" />
+                <span className="relative inline-flex h-3 w-3 rounded-full bg-[#E3601B]" />
               </span>
               <p className="font-ce text-fluid-16 font-semibold leading-snug text-[#1e293b]">
                 New cassette AC assembly lines have recently come online for
@@ -376,7 +376,7 @@ export function CassetsSection({ items = defaultCardItems, onSelect }: CardsProp
               {recentLines.map((brand) => (
                 <li
                   key={brand}
-                  className="cursor-default rounded-full border border-[#e2e8f0] bg-white px-4 py-1.5 font-ce text-sm font-semibold text-[#1e293b] shadow-[0_1px_4px_rgba(0,0,0,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-transparent hover:bg-[#1555a3] hover:text-white motion-reduce:transition-none"
+                  className="cursor-default rounded-full border border-[#e2e8f0] bg-white px-4 py-1.5 font-ce text-sm font-semibold text-[#1e293b] shadow-[0_1px_4px_rgba(0,0,0,0.05)] transition-all duration-300 hover:-translate-y-0.5 hover:border-transparent hover:bg-[#E3601B] hover:text-white motion-reduce:transition-none"
                 >
                   {brand}
                 </li>

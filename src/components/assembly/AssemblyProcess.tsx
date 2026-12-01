@@ -60,25 +60,25 @@ export default function AssemblyProcessSection() {
             <h2 className="text-fluid-40 font-extrabold text-[#1e293b] leading-none ">
               From Components to
             </h2>
-            <h2 className="text-fluid-40 font-extrabold text-[#0055b8] leading-none">
+            <h2 className="text-fluid-40 font-extrabold text-[#E3601B] leading-none">
               Finished Products
             </h2>
           </div>
         </div>
         <div className="lg:hidden ">
-          <div className="relative pl-6 border-l-2 border-[#0055b8] ml-4 space-y-6">
+          <div className="relative pl-6 border-l-2 border-[#E3601B] ml-4 space-y-6">
             {steps.map((step, index) => (
               <div key={index} className="relative">
                 {/* Node Indicator */}
-                <div className="absolute -left-[31px] top-6 w-[18px] h-[18px] rounded-full bg-[#0055b8] border-[3px] border-white shadow-md" />
+                <div className="absolute -left-[31px] top-6 w-[18px] h-[18px] rounded-full bg-[#E3601B] border-[3px] border-white shadow-md" />
 
                 {/* Mobile Card (Whole Blue BG with Inset White Text Card) */}
-                <div className="flex items-center bg-[#0055b8] p-1.5 rounded-[26px] shadow-[0_8px_20px_rgba(0,40,100,0.15)] max-w-md min-h-[78px]">
+                <div className="flex items-center bg-[#E3601B] p-1.5 rounded-[26px] shadow-[0_8px_20px_rgba(184,71,12,0.15)] max-w-md min-h-[78px]">
                   <div className="shrink-0 w-[50px] h-[50px] rounded-full border-[2.5px] border-white flex items-center justify-center text-white font-bold text-lg ml-1">
                     {step.number}
                   </div>
                   <div className="flex-1 ml-2.5 bg-white rounded-r-[22px] rounded-l-[12px] p-3 flex flex-col justify-center text-left">
-                    <h4 className="text-[13px] font-bold text-[#0055b8] leading-tight mb-1">
+                    <h4 className="text-[13px] font-bold text-[#E3601B] leading-tight mb-1">
                       {step.title}
                     </h4>
                     <p className="text-[11px] text-[#475569] leading-tight">
@@ -102,15 +102,15 @@ export default function AssemblyProcessSection() {
                 className="relative flex flex-col items-center justify-center flex-1"
               >
                 <div
-                  className={`absolute w-0.75 bg-[#0055b8] z-10 ${
+                  className={`absolute w-0.75 bg-[#E3601B] z-10 ${
                     isTop ? "bottom-1/2 h-19" : "top-1/2 h-19"
                   }`}
                 />
 
-                <div className="relative z-20 w-6 h-6 rounded-full bg-[#0055b8] border-[3.5px] border-white shadow-[0_2px_6px_rgba(0,0,0,0.25)]" />
+                <div className="relative z-20 w-6 h-6 rounded-full bg-[#E3601B] border-[3.5px] border-white shadow-[0_2px_6px_rgba(0,0,0,0.25)]" />
 
                 <div
-                  className={`absolute overflow-visible left-1/2 -translate-x-10 z-30 flex items-center bg-[#0055b8] h-26 p-2 rounded-full shadow-[0_5px_0_0_#cbd5e1,0_20px_25px_-5px_rgba(0,0,0,0.1)] shadow-blue-950 transition-transform duration-300 hover:scale-105 ${
+                  className={`absolute overflow-visible left-1/2 -translate-x-10 z-30 flex items-center bg-[#E3601B] h-26 p-2 rounded-full shadow-[0_5px_0_0_#cbd5e1,0_20px_25px_-5px_rgba(0,0,0,0.1)] shadow-[#8F360A] transition-transform duration-300 hover:scale-105 ${
                     isTop ? "bottom-[calc(50%+72px)]" : "top-[calc(50%+72px)]"
                   }`}
                 >
@@ -127,7 +127,7 @@ export default function AssemblyProcessSection() {
                       }
                     >
                       <div className="px-6 flex-col flex">
-                        <h4 className="text-fluid-16 font-bold text-[#0055b8] leading-none">
+                        <h4 className="text-fluid-16 font-bold text-[#E3601B] leading-none">
                           {step.title}
                         </h4>
                         <p className="text-xs text-[#475569] leading-[1.28] font-normal line-clamp-3">

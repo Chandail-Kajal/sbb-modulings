@@ -85,7 +85,7 @@ export default function ProcessDiagram() {
               />
             </filter>
 
-            {/* Exact Figma Linear Gradient: #569FF2 -> #0057B8 */}
+            {/* Exact Figma Linear Gradient: #F28A3A -> #E3601B */}
             <linearGradient
               id="figmaLinearGrad"
               x1="0%"
@@ -93,8 +93,8 @@ export default function ProcessDiagram() {
               x2="0%"
               y2="100%"
             >
-              <stop offset="0%" stopColor="#569FF2" />
-              <stop offset="100%" stopColor="#0057B8" />
+              <stop offset="0%" stopColor="#F28A3A" />
+              <stop offset="100%" stopColor="#E3601B" />
             </linearGradient>
 
             {/* Fine Grain Texture matching Image 1 */}

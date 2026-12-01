@@ -29,7 +29,7 @@ export default function NotFound() {
               <li key={href}>
                 <Link
                   href={href}
-                  className="inline-block rounded-xl border border-[#0052cc] px-5 py-2.5 text-fluid-16 font-medium text-[#0052cc] hover:bg-[#0052cc]/5"
+                  className="inline-block rounded-xl border border-button px-5 py-2.5 text-fluid-16 font-medium text-button hover:bg-button/5"
                 >
                   {label}
                 </Link>

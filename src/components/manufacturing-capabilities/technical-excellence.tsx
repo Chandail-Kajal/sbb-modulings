@@ -19,7 +19,7 @@ const features: FeatureItem[] = [
     id: "advanced-infrastructure",
     title: "Advanced Infrastructure",
     description:
-      "Four manufacturing units in Bawal, Rewari, combining dedicated moulding halls, assembly lines and finished-goods warehousing under one group, with a 25-ton overhead crane for large tool and component handling.",
+      "Three manufacturing units in Bawal, Rewari, combining dedicated moulding halls, assembly lines and finished-goods warehousing under one group, with a 25-ton overhead crane for large tool and component handling.",
     imageSrc: "/advanced-infrastructure.jpg",
     imageAlt: "SBB Mouldings production hall with injection moulding machines",
     icon: Factory,
@@ -56,7 +56,7 @@ export default function Tec() {
       disablePaddingY
     >
       {/* Background */}
-      <div className="pointer-events-none absolute inset-0 z-0 bg-linear-to-b from-[#f4f8ff] via-white to-[#f4f8ff]">
+      <div className="pointer-events-none absolute inset-0 z-0 bg-linear-to-b from-[#f3f7f9] via-white to-[#f3f7f9]">
         <Image
           src="/map-bg.jpg"
           alt=""
@@ -72,7 +72,7 @@ export default function Tec() {
         <div className="mx-auto mb-10 max-w-3xl text-center sm:mb-14 lg:mb-16">
           
           <h2 className="text-fluid-40 font-extrabold leading-tight tracking-tight text-slate-900">
-            <span className="text-[#0052cc]">Core Manufacturing</span>{" "}
+            <span className="text-[#E3601B]">Core Manufacturing</span>{" "}
             Capabilities
           </h2>
 
@@ -90,7 +90,7 @@ export default function Tec() {
             return (
               <article
                 key={feature.id}
-                className="flex h-full flex-col rounded-[28px] border border-white bg-white/80 p-3.5 shadow-[0_12px_40px_rgba(30,90,180,0.10)] backdrop-blur-sm transition-transform duration-300 hover:-translate-y-1"
+                className="flex h-full flex-col rounded-[28px] border border-white bg-white/80 p-3.5 shadow-[0_12px_40px_rgba(242,138,58,0.10)] backdrop-blur-sm transition-transform duration-300 hover:-translate-y-1"
               >
                 {/* Image + icon badge */}
                 <div className="relative">
@@ -108,7 +108,7 @@ export default function Tec() {
                     className="absolute -bottom-7 left-3 flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border-4 border-white text-white shadow-md"
                     style={{
                       backgroundImage:
-                        "linear-gradient(115deg, #3b82f6 0%, #1e40af 100%)",
+                        "linear-gradient(115deg, #F28A3A 0%, #B8470C 100%)",
                     }}
                   >
                     <div
@@ -124,7 +124,7 @@ export default function Tec() {
 
                 {/* Content */}
                 <div className="flex flex-1 flex-col px-3 pb-2 pt-10">
-                  <h3 className="text-fluid-24 font-bold leading-tight tracking-tight text-[#0052cc]">
+                  <h3 className="text-fluid-24 font-bold leading-tight tracking-tight text-[#E3601B]">
                     {feature.title}
                   </h3>
                   <p className="mt-3 text-fluid-16 leading-relaxed text-slate-500">
@@ -135,7 +135,7 @@ export default function Tec() {
                     <Link
                       href={feature.href}
                       aria-label={`Learn more about ${feature.title}`}
-                      className="flex h-12 w-12 items-center justify-center rounded-full bg-[#e6effc] text-[#0052cc] transition-colors hover:bg-[#0052cc] hover:text-white"
+                      className="flex h-12 w-12 items-center justify-center rounded-full bg-[#e8eff3] text-[#E3601B] transition-colors hover:bg-[#E3601B] hover:text-white"
                     >
                       <ArrowRight className="h-5 w-5" />
                     </Link>

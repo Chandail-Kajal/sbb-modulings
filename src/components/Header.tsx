@@ -49,11 +49,12 @@ export const Header = () => {
           <div className="shrink-0 flex items-center">
             <Link href="/" aria-label={`${site.name} — ${site.tagline} — home`} className="flex flex-col items-end">
               <Image
-                className={site.showTaglineWithLogo ? "h-11 sm:h-12 w-auto" : "h-15 w-auto"}
-                src="/shreelogo.svg"
-                height={824}
-                width={3577}
-                alt="SBB Mouldings logo"
+                className={site.showTaglineWithLogo ? "h-11 sm:h-12 w-auto" : "h-11 sm:h-12 lg:h-14 w-auto"}
+                src="/sbb-logo.svg"
+                height={48}
+                width={209}
+                alt="SBB Mouldings — Moulding Your Trust"
+                unoptimized
                 priority
               />
               {site.showTaglineWithLogo && (
@@ -124,7 +125,7 @@ export const Header = () => {
           <div className="hidden sm:flex items-center shrink-0 text-fluid-16">
             <Link
               href="/contact-us"
-              className="font-medium rounded-lg bg-primary text-white p-2.5 px-6 hover:bg-primary-light transition-colors whitespace-nowrap"
+              className="font-medium rounded-lg bg-button text-white p-2.5 px-6 hover:bg-button-hover transition-colors whitespace-nowrap"
             >
               Request a Quote
             </Link>
@@ -194,7 +195,7 @@ export const Header = () => {
               <Link
                 href="/contact-us"
                 onClick={() => setMobileMenuOpen(false)}
-                className="block w-full text-center text-fluid-16 font-medium rounded-lg bg-primary text-white p-3 px-4 hover:bg-primary-light transition-colors"
+                className="block w-full text-center text-fluid-16 font-medium rounded-lg bg-button text-white p-3 px-4 hover:bg-button-hover transition-colors"
               >
                 Request a Quote
               </Link>

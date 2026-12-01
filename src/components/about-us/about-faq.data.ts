@@ -18,7 +18,7 @@ export const faqs: readonly FaqData[] = [
     id: "growth",
     question: "How has SBB Mouldings grown since 2018?",
     answer:
-      "From a single unit to four manufacturing units in Bawal, Rewari, with revenue growing roughly 6x — from ₹25.5 Cr (FY19-20) to ₹150 Cr (FY25-26).",
+      "From a single unit to three manufacturing units in Bawal, Rewari, with revenue growing roughly 6x — from ₹25.5 Cr (FY19-20) to ₹150 Cr (FY25-26).",
   },
   {
     id: "leadership",

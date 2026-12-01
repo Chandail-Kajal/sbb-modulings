@@ -93,7 +93,7 @@ export function WhyUs() {
               CHOOSE US
             </p>
             <h2 className="text-fluid-40 font-neue font-bold leading-none text-[#1e293b]">
-              Why <span className="text-[#0055b8]">SBB Mouldings?</span>
+              Why <span className="text-[#E3601B]">SBB Mouldings?</span>
             </h2>
           </div>
 
@@ -147,9 +147,9 @@ const WhyUsCard = ({ item, isActive, paused, onActivate, onPause, onResume }: Ca
       }}
       onBlur={onResume}
       onClick={onActivate}
-      className={`relative flex min-h-[190px] cursor-pointer select-none flex-col gap-3 overflow-hidden rounded-2xl border p-5 text-left transition-all duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0055b8] focus-visible:ring-offset-2 ${
+      className={`relative flex min-h-[190px] cursor-pointer select-none flex-col gap-3 overflow-hidden rounded-2xl border p-5 text-left transition-all duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E3601B] focus-visible:ring-offset-2 ${
         isActive
-          ? "-translate-y-1 border-transparent bg-[#0055b8] text-white shadow-[0_12px_28px_rgba(0,85,184,0.3)]"
+          ? "-translate-y-1 border-transparent bg-[#E3601B] text-white shadow-[0_12px_28px_rgba(227,96,27,0.3)]"
           : "border-slate-200/90 bg-white text-[#1e293b] shadow-[0_2px_8px_rgba(0,0,0,0.03)]"
       }`}
     >
@@ -164,7 +164,7 @@ const WhyUsCard = ({ item, isActive, paused, onActivate, onPause, onResume }: Ca
       {/* Icon badge */}
       <div
         className={`relative z-10 flex size-11 items-center justify-center rounded-xl transition-colors duration-500 ${
-          isActive ? "bg-white/15 text-white" : "bg-[#0055b8]/10 text-[#0055b8]"
+          isActive ? "bg-white/15 text-white" : "bg-[#E3601B]/10 text-[#E3601B]"
         }`}
       >
         <Icon className="size-6" />
@@ -176,7 +176,7 @@ const WhyUsCard = ({ item, isActive, paused, onActivate, onPause, onResume }: Ca
         </h3>
         <p
           className={`text-sm font-neue leading-relaxed transition-colors duration-500 ${
-            isActive ? "text-blue-100" : "text-slate-600"
+            isActive ? "text-[#DCE8EE]" : "text-slate-600"
           }`}
         >
           {description}

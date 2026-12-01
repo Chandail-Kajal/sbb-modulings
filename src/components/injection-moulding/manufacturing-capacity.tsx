@@ -34,7 +34,7 @@ export function ManufacturingCapacity() {
 
         <h2 className="text-fluid-40 font-bold tracking-tight text-neutral-900 leading-tight">
           Manufacturing Capacity That Grows <br />
-          With <span className="text-[#0052cc]">Your Requirements</span>
+          With <span className="text-[#E3601B]">Your Requirements</span>
         </h2>
 
         {/* Subtext */}

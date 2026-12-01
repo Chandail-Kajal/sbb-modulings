@@ -23,7 +23,7 @@ export function ControlledManufacturing() {
               Quality & Traceability
             </p>
             <h2 className="text-fluid-40 font-bold leading-none  text-neutral-900">
-              <span className="text-[#0052cc]">Controlled Manufacturing</span>{" "}
+              <span className="text-[#E3601B]">Controlled Manufacturing</span>{" "}
               <br />
               <span>at Every Stage.</span>
             </h2>

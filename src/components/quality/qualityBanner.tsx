@@ -9,7 +9,7 @@ export const QualityBanner = () => {
           className="relative w-full rounded-3xl sm:rounded-4xl overflow-hidden p-6 sm:px-10 sm:py-8 lg:px-16 lg:py-12 flex flex-col md:flex-row justify-between items-center gap-6 sm:gap-8"
           style={{
             backgroundImage:
-              "linear-gradient(135deg, #4b92e7 0%, #1562b8 100%)",
+              "linear-gradient(135deg, #F28A3A 0%, #E3601B 100%)",
             boxShadow: "4px 4px 8px 0px rgba(0, 0, 0, 0.25)",
           }}
         >
@@ -29,10 +29,10 @@ export const QualityBanner = () => {
               a facility audit to see our systems in action.
             </p>
             <div className="pt-2 flex flex-col sm:flex-row gap-3 sm:gap-4 w-full">
-              <Link href="/contact-us?enquiry=quality-documents" className="w-full sm:w-auto text-center bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+              <Link href="/contact-us?enquiry=quality-documents" className="w-full sm:w-auto text-center bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Request Our Quality Documentation
 </Link>
-              <Link href="/contact-us?enquiry=facility-audit" className="w-full sm:w-auto text-center bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
+              <Link href="/contact-us?enquiry=facility-audit" className="w-full sm:w-auto text-center bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-md inline-block text-center">
 Schedule a Facility Audit
 </Link>
             </div>

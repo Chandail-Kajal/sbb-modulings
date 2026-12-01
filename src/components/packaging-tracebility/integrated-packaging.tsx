@@ -134,10 +134,10 @@ export function IntegratedPackaging() {
                 "left-0 w-full lg:w-[38%] xl:w-[36%] bg-[#f1f3f5] text-[#23272e] shadow-sm opacity-100 z-10 cursor-pointer hover:bg-[#eaecee]";
             } else if (isRightActive) {
               stateClasses =
-                "left-0 lg:left-[40%] xl:left-[38%] w-full lg:w-[60%] xl:w-[62%] bg-[#0057b7] text-white shadow-xl opacity-100 z-20 cursor-pointer";
+                "left-0 lg:left-[40%] xl:left-[38%] w-full lg:w-[60%] xl:w-[62%] bg-[#E3601B] text-white shadow-xl opacity-100 z-20 cursor-pointer";
             } else if (isUpcoming) {
               stateClasses =
-                "left-[105%] w-full lg:w-[60%] xl:w-[62%] bg-[#0057b7] text-white opacity-0 pointer-events-none z-0";
+                "left-[105%] w-full lg:w-[60%] xl:w-[62%] bg-[#E3601B] text-white opacity-0 pointer-events-none z-0";
             }
 
             return (
@@ -174,7 +174,7 @@ export function IntegratedPackaging() {
                     className={`font-bold transition-colors duration-1000 ease-in-out leading-snug tracking-tight ${
                       isRightActive
                         ? "text-white text-lg sm:text-xl xl:text-[23px]"
-                        : "text-[#0057b7] text-fluid-24"
+                        : "text-[#E3601B] text-fluid-24"
                     }`}
                   >
                     {card.title}
@@ -197,7 +197,7 @@ export function IntegratedPackaging() {
           <span className="text-fluid-24">{cards[activeIndex].id}</span>
           <div className="relative flex-1 h-1 bg-[#e4e7eb] rounded-full overflow-hidden">
             <div
-              className="absolute top-0 left-0 h-full bg-[#0057b7] transition-all duration-1200 ease-in-out rounded-full"
+              className="absolute top-0 left-0 h-full bg-[#E3601B] transition-all duration-1200 ease-in-out rounded-full"
               style={{
                 width: `${((activeIndex + 1) / cards.length) * 100}%`,
               }}

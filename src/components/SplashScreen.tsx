@@ -9,7 +9,7 @@ interface SplashScreenProps {
   brandName?: string;
   /** Optional line shown beneath the brand name */
   tagline?: string;
-  /** White SVG used as the logo mask */
+  /** White logo (SVG) used as the mask; its shape is drawn in white */
   logoSrc?: string;
 }
 
@@ -20,7 +20,7 @@ export default function SplashScreen({
   stableDuration = 3500,
   brandName = "",
   tagline = "",
-  logoSrc = "/shree_logowhite.svg",
+  logoSrc = "/sbb-logo-white.svg",
 }: SplashScreenProps) {
   const [isFadingOut, setIsFadingOut] = useState(false);
   const [sheenRuns, setSheenRuns] = useState(0);
@@ -235,7 +235,7 @@ export default function SplashScreen({
         {/* Logo box: stays still so cursor math is stable */}
         <div
           ref={frameRef}
-          className="relative h-52 w-52 cursor-pointer touch-manipulation sm:h-64 sm:w-64"
+          className="relative h-[4.5rem] w-[20rem] cursor-pointer touch-manipulation sm:h-28 sm:w-[31rem]"
           onPointerDown={() => {
             pressed.current = true;
           }}

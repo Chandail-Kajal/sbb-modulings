@@ -12,7 +12,7 @@ export const faqs: readonly FaqData[] = [
     id: "facilities",
     question: "How many facilities does SBB operate, and where?",
     answer:
-      "Four manufacturing units, all in Bawal, District Rewari, Haryana.",
+      "Three manufacturing units, all in Bawal, District Rewari, Haryana.",
   },
   {
     id: "certifications",

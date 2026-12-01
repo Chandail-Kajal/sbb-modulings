@@ -26,7 +26,7 @@ export function Packaging() {
             <h2 className="text-fluid-40 font-extrabold text-[#1e293b] leading-none ">
               Ready-to-Dispatch.
             </h2>
-            <h2 className="text-fluid-40 font-extrabold text-[#0055b8] leading-none">
+            <h2 className="text-fluid-40 font-extrabold text-[#E3601B] leading-none">
               Fully Traceable.
             </h2>
           </div>

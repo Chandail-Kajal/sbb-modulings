@@ -24,6 +24,6 @@ export const faqs: readonly FaqData[] = [
     id: "locations",
     question: "Where are SBB's manufacturing units located?",
     answer:
-      "Four units, all in Bawal, District Rewari, Haryana — addresses are listed above.",
+      "Three units, all in Bawal, District Rewari, Haryana — addresses are listed above.",
   },
 ];

@@ -27,7 +27,7 @@ export default function Assembly() {
                     {/* Main Headline */}
                     <h1 className="text-fluid-40 font-bold tracking-tight text-neutral-900 leading-tight">
                         Precision Assembly.{' '}
-                        <span className="text-[#0052cc]">Built for Production.</span>
+                        <span className="text-[#E3601B]">Built for Production.</span>
                     </h1>
 
                     {/* Description Paragraphs */}
@@ -42,7 +42,7 @@ export default function Assembly() {
 
                     {/* CTA Button */}
                     <div className="mt-8">
-                        <Link href="/contact-us?enquiry=quote" className="px-6 py-2.5 rounded-lg bg-[#0052cc] text-white text-sm font-medium hover:bg-[#0041a3] transition-colors inline-block text-center">
+                        <Link href="/contact-us?enquiry=quote" className="px-6 py-2.5 rounded-lg bg-button text-white text-sm font-medium hover:bg-button-hover transition-colors inline-block text-center">
 Request a Quote
 </Link>
                     </div>

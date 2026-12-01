@@ -96,7 +96,7 @@ export function OurJourney() {
           </p>
           <h2 className="text-fluid-40 font-extrabold leading-none tracking-tight">
             <span className="text-[#212529] block">Growing Through</span>{" "}
-            <span className="text-[#0052cc] block">
+            <span className="text-[#E3601B] block">
               Manufacturing Excellence
             </span>
           </h2>
@@ -135,7 +135,7 @@ export function OurJourney() {
           >
             <div className="text-2xl sm:text-3xl xl:text-4xl font-bold tracking-tight leading-none text-[#212529]">
               {activeItem.yearPrefix}
-              <span className="text-[#0052cc]">{activeItem.yearHighlight}</span>
+              <span className="text-[#E3601B]">{activeItem.yearHighlight}</span>
             </div>
             <span className="sm:text-[12px] text-[10px] text-[#6c757d] font-normal whitespace-nowrap">
               {activeItem.label}
@@ -144,7 +144,7 @@ export function OurJourney() {
           <div className="relative w-full flex items-center">
             <div className="absolute left-0 right-0 h-0.5 bg-[#212529]" />
             <div
-              className="absolute left-0 h-[2.5px] bg-[#0052cc] transition-all duration-300 ease-out"
+              className="absolute left-0 h-[2.5px] bg-[#E3601B] transition-all duration-300 ease-out"
               style={{ width: `${activePositionPercent}%` }}
             />
             <div className="relative w-full flex items-center justify-between">
@@ -167,10 +167,10 @@ export function OurJourney() {
                     <span
                       className={`block rounded-full transition-all duration-200 ${
                         isSelected
-                          ? "w-4 h-4 bg-white border-[3px] border-[#0052cc] ring-2 ring-[#0052cc]/20"
+                          ? "w-4 h-4 bg-white border-[3px] border-[#E3601B] ring-2 ring-[#E3601B]/20"
                           : isPassed
-                            ? "w-3 h-3 bg-[#0052cc] border-2 border-white"
-                            : "w-3 h-3 bg-white border-2 border-[#212529] hover:border-[#0052cc]"
+                            ? "w-3 h-3 bg-[#E3601B] border-2 border-white"
+                            : "w-3 h-3 bg-white border-2 border-[#212529] hover:border-[#E3601B]"
                       }`}
                     />
                   </button>

@@ -47,7 +47,7 @@ export function IndustriesWeServe() {
           {industries.map((industry) => (
             <div
               key={industry.title}
-              className="overflow-hidden rounded-3xl p-6 shadow-sm sm:p-6 lg:p-10 bg-[#FAFCFF]"
+              className="overflow-hidden rounded-3xl p-6 shadow-sm sm:p-6 lg:p-10 bg-[#fafcfd]"
             >
               <div className="relative h-40 w-full overflow-hidden rounded-3xl sm:h-50 lg:h-60">
                 <Image

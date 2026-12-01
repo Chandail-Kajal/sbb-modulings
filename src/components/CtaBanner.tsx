@@ -9,8 +9,8 @@ export const CtaBanner = () => {
         <div
           className="relative w-full rounded-3xl sm:rounded-4xl overflow-hidden p-6 sm:px-12 sm:py-8 lg:px-18 lg:py-14 flex flex-col md:flex-row justify-between items-center gap-8"
           style={{
-            // 1. Linear Gradient (#569FF2 -> #0057B8)
-            backgroundImage: "linear-gradient(to right, #569FF2, #0057B8)",
+            // 1. Linear Gradient (#F28A3A -> #E3601B)
+            backgroundImage: "linear-gradient(to right, #F28A3A, #E3601B)",
             // 2. Drop Shadow (X: 4, Y: 4, Blur: 8, Spread: 0, #000000 @ 25%)
             boxShadow: "4px 4px 8px 0px rgba(0, 0, 0, 0.25)",
           }}
@@ -36,7 +36,7 @@ export const CtaBanner = () => {
               supports your moulding and assembly program end to end.
             </p>
             <div className="pt-2 w-full sm:w-auto">
-              <Link href="/contact-us?enquiry=quote" className="w-full sm:w-auto bg-white text-[#0057B8] hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-lg transition-colors cursor-pointer shadow-md inline-block text-center">
+              <Link href="/contact-us?enquiry=quote" className="w-full sm:w-auto bg-white text-button hover:bg-gray-100 font-semibold text-fluid-16 px-6 py-3 rounded-lg transition-colors cursor-pointer shadow-md inline-block text-center">
 Request a Quote
 </Link>
             </div>

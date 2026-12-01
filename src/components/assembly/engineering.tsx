@@ -27,7 +27,7 @@ export function Engineering() {
               <h2 className="font-neue text-fluid-40 font-extrabold leading-none tracking-tight text-white drop-shadow-md">
                 From Drawing to
               </h2>
-              <h2 className="font-neue text-fluid-40 font-extrabold leading-none tracking-tight text-[#2b77c9] drop-shadow-md">
+              <h2 className="font-neue text-fluid-40 font-extrabold leading-none tracking-tight text-[#F28A3A] drop-shadow-md">
                 Mass Production
               </h2>
             </div>
